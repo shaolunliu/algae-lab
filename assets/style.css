@@ -291,3 +291,4 @@ a.card .pair img { aspect-ratio: 2 / 3 !important; }
 .strain-table.cols7 thead th:nth-child(5), .strain-table.cols7 thead th:nth-child(6) { text-align: right; }
 .strain-table.cols7 tbody th { white-space: normal; }
 .strain-table td.sp, .strain-table tbody th { overflow-wrap: anywhere; }
+@media (max-width: 899px) { .strain-table.cols7 { min-width: 62rem; } }
