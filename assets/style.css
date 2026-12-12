@@ -302,3 +302,5 @@ ol.steps li { margin: .35rem 0; }
 .cta a { color: #fff; text-decoration: underline; }
 .diagram { margin: 1.5rem 0; }
 .diagram img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #d6e2ea; }
+.diagram-scroll { overflow-x: auto; border: 1px solid #d6e2ea; border-radius: 8px; background: #f7fafc; }
+.diagram-scroll svg.landscape { display: block; width: 100%; height: auto; min-width: 46rem; }
