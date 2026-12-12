@@ -254,12 +254,13 @@ a.card .pair img { aspect-ratio: 2 / 3 !important; }
 /* Cover articles (publications) */
 .cover-articles { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); margin: 1rem 0 2.5rem; }
 .cover-card { display: flex; gap: 1.25rem; align-items: flex-start; background: var(--surface, #fff); border: 1px solid var(--line); border-radius: 10px; padding: 1.15rem; box-shadow: var(--shadow); }
-.cover-card img { width: 9.5rem; flex: none; border: 1px solid var(--line); border-radius: 4px; }
+.cover-card > a { flex: 0 0 10rem; display: block; }
+.cover-card img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 4px; }
 .cover-card p { margin: 0 0 .5rem; }
 .cover-issue { font-weight: 700; color: var(--accent-dark); }
 .cover-title { font-size: 1.05rem; line-height: 1.45; }
 .cover-authors { color: var(--muted); font-size: .92rem; }
-@media (max-width: 600px) { .cover-card { flex-direction: column; } .cover-card img { width: 11rem; } }
+@media (max-width: 600px) { .cover-card { flex-direction: column; } .cover-card > a { flex-basis: auto; width: 12rem; } }
 
 /* Gallery: species photos */
 .species-grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
