@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+<title id="t">Will grazers eat the seaweed that harms coral?</title><desc id="d">Schematic of feeding trials at Dongsha Atoll. Sea urchins and green sea turtles were offered Gracilaria, a seaweed herbivores usually like, and Galaxaura divaricata, which harms corals. Urchins ate 2 to 8 times less Galaxaura than Gracilaria, and turtles almost entirely avoided Galaxaura.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0b3c5d"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0072B2"/></marker></defs>
+<rect width="640" height="360" fill="#f6f8fa"/>
+<text x="20" y="38" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="700" fill="#1b2a33" text-anchor="start">Will grazers eat the seaweed that harms coral?</text>
+<text x="20" y="64" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#46535e" text-anchor="start">海膽和綠蠵龜願意吃傷害珊瑚的海藻嗎？</text>
+<rect x="548" y="16" width="76" height="28" rx="14" fill="#fff" stroke="#c9d5de" stroke-width="1.5"/>
+<text x="586" y="36" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#46535e" text-anchor="middle">示意</text>
+<path d="M288.6666666666667 124 c-4 -14 -14 -18 -16 -32" fill="none" stroke="#a23b5a" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M292.0 124 c0 -16 4 -24 2 -38" fill="none" stroke="#a23b5a" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M295.3333333333333 124 c4 -14 12 -18 16 -30" fill="none" stroke="#a23b5a" stroke-width="3.5" stroke-linecap="round"/>
+<text x="330" y="102" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start"><tspan font-style="italic">Gracilaria</tspan></text>
+<text x="330" y="124" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">familiar food</text>
+<ellipse cx="476" cy="124" rx="5" ry="6" fill="#d98aa9" stroke="#7d3a62" stroke-width="1.5"/>
+<ellipse cx="476" cy="113" rx="5" ry="6" fill="#d98aa9" stroke="#7d3a62" stroke-width="1.5"/>
+<ellipse cx="468" cy="103" rx="5" ry="6" fill="#d98aa9" stroke="#7d3a62" stroke-width="1.5"/>
+<ellipse cx="462" cy="93" rx="5" ry="6" fill="#d98aa9" stroke="#7d3a62" stroke-width="1.5"/>
+<ellipse cx="484" cy="103" rx="5" ry="6" fill="#d98aa9" stroke="#7d3a62" stroke-width="1.5"/>
+<ellipse cx="490" cy="93" rx="5" ry="6" fill="#d98aa9" stroke="#7d3a62" stroke-width="1.5"/>
+<text x="500" y="102" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start"><tspan font-style="italic">Galaxaura</tspan></text>
+<text x="500" y="124" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">harms coral</text>
+<line x1="20" y1="140" x2="620" y2="140" stroke="#c9d5de" stroke-width="1.5"/>
+<line x1="52" y1="186" x2="76.0" y2="186.0" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="74.2" y2="195.2" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="69.0" y2="203.0" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="61.2" y2="208.2" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="52.0" y2="210.0" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="42.8" y2="208.2" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="35.0" y2="203.0" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="29.8" y2="195.2" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="28.0" y2="186.0" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="29.8" y2="176.8" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="35.0" y2="169.0" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="42.8" y2="163.8" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="52.0" y2="162.0" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="61.2" y2="163.8" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="69.0" y2="169.0" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="186" x2="74.2" y2="176.8" stroke="#3b2a4d" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="52" cy="186" r="14" fill="#5b4675" stroke="#3b2a4d" stroke-width="2"/>
+<text x="92" y="182" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start">Sea</text>
+<text x="92" y="204" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start">urchin</text>
+<ellipse cx="70" cy="266" rx="9" ry="7" fill="#7fbf9a" stroke="#1f5a3a" stroke-width="2"/>
+<ellipse cx="34" cy="252" rx="9" ry="5" fill="#7fbf9a" stroke="#1f5a3a" stroke-width="2" transform="rotate(30 34 252)"/>
+<ellipse cx="58" cy="252" rx="9" ry="5" fill="#7fbf9a" stroke="#1f5a3a" stroke-width="2" transform="rotate(-30 58 252)"/>
+<ellipse cx="34" cy="280" rx="9" ry="5" fill="#7fbf9a" stroke="#1f5a3a" stroke-width="2" transform="rotate(-30 34 280)"/>
+<ellipse cx="58" cy="280" rx="9" ry="5" fill="#7fbf9a" stroke="#1f5a3a" stroke-width="2" transform="rotate(30 58 280)"/>
+<ellipse cx="46" cy="266" rx="20" ry="15" fill="#4f9a6e" stroke="#1f5a3a" stroke-width="2"/>
+<path d="M36 266 H56 M46 256 V276" stroke="#1f5a3a" stroke-width="1.5"/>
+<text x="92" y="262" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start">Green</text>
+<text x="92" y="284" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start">turtle</text>
+<line x1="20" y1="228" x2="620" y2="228" stroke="#c9d5de" stroke-width="1.5"/>
+<circle cx="300" cy="186" r="15" fill="#009E73"/><path d="M293 186 l5 6 l10 -12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="324" y="192" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="400" fill="#1b2a33" text-anchor="start">eaten</text>
+<circle cx="470" cy="186" r="15" fill="#fff" stroke="#E69F00" stroke-width="3"/><path d="M463 186 H477" stroke="#1b2a33" stroke-width="3.5" stroke-linecap="round"/>
+<text x="494" y="192" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start">2–8× less</text>
+<circle cx="300" cy="266" r="15" fill="#009E73"/><path d="M293 266 l5 6 l10 -12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="324" y="272" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="400" fill="#1b2a33" text-anchor="start">eaten</text>
+<circle cx="470" cy="266" r="15" fill="#D55E00"/><path d="M464 260 l12 12 M476 260 l-12 12" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+<text x="494" y="272" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start">almost</text>
+<text x="494" y="294" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start">avoided</text>
+<line x1="20" y1="322" x2="620" y2="322" stroke="#c9d5de" stroke-width="1.5"/>
+<text x="20" y="346" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">Feeding trials at Dongsha Atoll. Ecology and Evolution 2024.</text>
+</svg>
