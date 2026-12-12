@@ -11,7 +11,7 @@
 <rect x="94.8" y="162.8" width="26.4" height="26.4" rx="2" fill="#E69F00" stroke="#1b2a33" stroke-width="2"/>
 <path d="M162 159.5 L177.75 187.25 L146.25 187.25z" fill="#56B4E9" stroke="#1b2a33" stroke-width="2" stroke-linejoin="round"/>
 <path d="M54 212.75 L69 230 L54 247.25 L39 230z" fill="#009E73" stroke="#1b2a33" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="123.0,230.0 115.5,242.99038105676658 100.5,242.99038105676658 93.0,230.0 100.5,217.00961894323342 115.5,217.00961894323342" fill="#F0E442" stroke="#1b2a33" stroke-width="2"/>
+<polygon points="123.0,230.0 115.5,242.99038105676658 100.5,242.99038105676658 93.0,230.0 100.5,217.00961894323342 115.5,217.00961894323342" fill="#0072B2" stroke="#1b2a33" stroke-width="2"/>
 <polygon points="162.0,212.8 166.4,223.9 178.4,224.7 169.1,232.3 172.1,244.0 162.0,237.5 151.9,244.0 154.9,232.3 145.6,224.7 157.6,223.9" fill="#D55E00" stroke="#1b2a33" stroke-width="2" stroke-linejoin="round"/>
 <text x="108" y="266" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="middle">many species</text>
 <path d="M214 183 H252" stroke="#0b3c5d" stroke-width="3" marker-end="url(#ah)"/>
