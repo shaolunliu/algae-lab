@@ -12,6 +12,7 @@ from pathlib import Path
 import html
 import json
 import re
+import hashlib
 from datetime import date
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -76,7 +77,7 @@ TEMPLATE = """<!DOCTYPE html>
 <meta property="og:image" content="{og_image}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v={css_v}">
 {jsonld}</head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -137,9 +138,10 @@ def build():
         jsonld = ""
         if name == "index":
             jsonld = '<script type="application/ld+json">' + json.dumps(JSON_LD, ensure_ascii=False) + "</script>\n"
+        css_v = hashlib.sha1((ROOT / "assets/style.css").read_bytes()).hexdigest()[:8]
         out = TEMPLATE.format(
             lang=lang, title=html.escape(title), desc=html.escape(desc), url=url, site=html.escape(SITE_NAME),
-            og_image=OG_IMAGE, jsonld=jsonld, nav=nav, band=band, body=body,
+            og_image=OG_IMAGE, jsonld=jsonld, nav=nav, band=band, body=body, css_v=css_v,
         )
         (ROOT / f"{name}.html").write_text(out, encoding="utf-8")
         urls.append(url)
