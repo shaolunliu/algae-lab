@@ -32,12 +32,12 @@ PAGES = [
     ("publications", "Publications 著作", "Publications 著作",
      "Full publication list of Prof. Shao-Lun (Allen) Liu 劉少倫 and the Algal Molecular Ecology Lab, Tunghai University, 2004 to now.", "en"),
     ("outreach", "Outreach 科普", "科普與媒體 Outreach",
-     "劉少倫的科普文章、專家意見與媒體受訪：藻礁、藍碳、外來藻類、環境DNA。Popular-science writing and media work by Shao-Lun (Allen) Liu.", "zh-Hant"),
-    ("culture-collection", "Culture Collection", "Tung-Hai Algal Lab Culture Collection",
+     "劉少倫談藻礁、藍碳、外來藻類與環境DNA的科普文章、專家意見與媒體受訪。Popular-science writing and media work by Shao-Lun (Allen) Liu.", "zh-Hant"),
+    ("culture-collection", "Culture collection 藻種庫", "THAL culture collection 藻種庫",
      "Tung-Hai Algal Lab (THAL) culture collection of Cyanidiales and other microalgae from geothermal areas of the West Pacific Island Chain.", "en"),
-    ("gallery", "Gallery", "Algae photo gallery",
+    ("gallery", "Gallery 相簿", "Gallery 相簿",
      "Algae photo gallery of the Algal Molecular Ecology Lab, Tunghai University.", "en"),
-    ("about", "Members 成員", "About",
+    ("about", "Members 成員", "Members 成員",
      "About the Algal Molecular Ecology Lab, Tunghai University: research focus on red algae and current lab members.", "en"),
 ]
 
@@ -46,9 +46,9 @@ BANDS = {
     "research": ("images/old-site/home/home-06-algal-reef.jpg", "From acidic hot springs to coral reefs: what we study and why"),
     "publications": ("images/old-site/publications/pub-field-02-algal-reef-quadrat.jpg", "Journal papers, books and book chapters, 2004 to now"),
     "outreach": ("images/old-site/publications/pub-field-03-intertidal-ulva-flat.jpg", "科普文章、專家意見與媒體受訪"),
-    "culture-collection": ("images/old-site/culture-collection/culture-01-cyanidiales-habitats-a-g.jpg", "Strains of Cyanidiales and other microalgae from geothermal areas"),
+    "culture-collection": ("images/old-site/culture-collection/culture-01-cyanidiales-habitats-a-g.jpg", "Tung-Hai Algal Lab strains of Cyanidiales and other microalgae from geothermal areas"),
     "gallery": ("images/old-site/publications/pub-field-09-coral-with-algal-turf.jpg", "Algae we meet in the field and under the microscope"),
-    "about": ("images/old-site/publications/pub-field-01-beach-team.jpg", "Our research focus and the people in the lab"),
+    "about": ("images/old-site/publications/pub-field-01-beach-team.jpg", "Who we are and the people in the lab"),
 }
 
 JSON_LD = {
