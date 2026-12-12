@@ -17,8 +17,14 @@ December 2026; Allen asked that Claude maintain the site from now on.
 - Styles: `assets/style.css`. Logo and favicon: `assets/logo-192.png`, `assets/favicon.png`
   (made from `images/old-site/home/home-01-logo.png`).
 
-Pages: `index` (Home), `about`, `publications`, `culture-collection`
-(Tung-Hai Algal Lab Culture Collection), `gallery` (Algae photo gallery).
+Pages: `index` (Home), `research` (five research themes + new taxa), `publications`,
+`outreach` (科普與媒體: popular-science articles, expert comments, interviews), `culture-collection`
+(Tung-Hai Algal Lab Culture Collection), `gallery` (Algae photo gallery), `about` (Members).
+
+`tools/build.py` also: bolds "Liu SL"/劉少倫 in the publication list, adds a year ids and the
+"Jump to year" menu at the `<!--JUMP-->` placeholder in `src/publications.html`, writes canonical,
+Open Graph/Twitter sharing tags, a JSON-LD Person record on the Home page (ORCID + Google Scholar),
+and `sitemap.xml`. Change `BASE_URL` there if the site moves to another address.
 
 ## Rules for content
 
@@ -31,6 +37,16 @@ Pages: `index` (Home), `about`, `publications`, `culture-collection`
   colour-blind-safe colours, and never use colour alone to carry meaning (links stay underlined;
   the current page in the nav is bold and underlined). Any new figure must follow the same rule.
 - Every image needs a meaningful `alt` text.
+
+## Outreach (科普) page rules
+
+- Each item is: date + venue tag, the original title linked to the original page, and a short
+  summary written in our own words. Never copy the full text of an article published by another
+  outlet, and never post unpublished drafts.
+- Only list pieces whose publication can be checked (a live link on the outlet's own site).
+  Three summaries (人社簡訊 2024, 海洋教育電子報 2022, MiTalkzine 2018 硫磺泉) were written from the
+  titles only because the PDFs could not be read; ask Allen to check them.
+- New papers on the Research page: link "Key papers" to the same URLs as `publications.html`.
 
 ## Common edits
 
