@@ -4,8 +4,6 @@
 <rect width="640" height="360" fill="#f6f8fa"/>
 <text x="20" y="38" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="700" fill="#1b2a33" text-anchor="start">Who can live in a hot, acidic spring?</text>
 <text x="20" y="64" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#46535e" text-anchor="start">誰能住在又熱又酸的溫泉裡？</text>
-<rect x="548" y="16" width="76" height="28" rx="14" fill="#fff" stroke="#c9d5de" stroke-width="1.5"/>
-<text x="586" y="36" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#46535e" text-anchor="middle">示意</text>
 <path d="M20 262 Q24 230 52 226 H168 Q196 230 200 262z" fill="#d9ccb4" stroke="#7a6748" stroke-width="2"/>
 <ellipse cx="110" cy="236" rx="78" ry="15" fill="#56B4E9" stroke="#0b3c5d" stroke-width="2"/>
 <path d="M72 214 c-8 -9 8 -13 0 -22 c-8 -9 8 -13 0 -22" fill="none" stroke="#8f9aa3" stroke-width="3" stroke-linecap="round"/>
@@ -43,4 +41,6 @@
 <text x="470" y="284" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2a33" text-anchor="start">known species</text>
 <line x1="20" y1="322" x2="620" y2="322" stroke="#c9d5de" stroke-width="1.5"/>
 <text x="20" y="346" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">Phycologia 2024. Not to scale.</text>
+<rect x="548" y="328" width="72" height="26" rx="13" fill="#fff" stroke="#c9d5de" stroke-width="1.5"/>
+<text x="584" y="347" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#46535e" text-anchor="middle">示意</text>
 </svg>

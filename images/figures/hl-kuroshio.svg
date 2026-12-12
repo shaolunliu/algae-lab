@@ -4,8 +4,6 @@
 <rect width="640" height="360" fill="#f6f8fa"/>
 <text x="20" y="38" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="700" fill="#1b2a33" text-anchor="start">How did a current split one seaweed in three?</text>
 <text x="20" y="64" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#46535e" text-anchor="start">黑潮如何讓一種海藻分成三個譜系？</text>
-<rect x="548" y="16" width="76" height="28" rx="14" fill="#fff" stroke="#c9d5de" stroke-width="1.5"/>
-<text x="586" y="36" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#46535e" text-anchor="middle">示意</text>
 <rect x="20" y="80" width="300" height="236" rx="10" fill="#dcecf6"/>
 <path d="M60 296 Q58 252 84 236 Q104 228 112 252 Q118 280 104 304z" fill="#e3d6bd" stroke="#7a6748" stroke-width="2"/>
 <path d="M150 214 Q140 186 152 162 Q164 146 170 168 Q176 196 160 220z" fill="#e3d6bd" stroke="#7a6748" stroke-width="2"/>
@@ -42,5 +40,7 @@
 <text x="372" y="282" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">Kuroshio begins</text>
 <text x="340" y="312" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2a33" text-anchor="start">Split about 3.7 million years ago</text>
 <line x1="20" y1="322" x2="620" y2="322" stroke="#c9d5de" stroke-width="1.5"/>
-<text x="20" y="346" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start"><tspan font-style="italic">Dichotomaria elegans</tspan>. Frontiers in Ecology and Evolution 2024. Map not to scale.</text>
+<text x="20" y="346" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start"><tspan font-style="italic">Dichotomaria elegans</tspan>. Front. Ecol. Evol. 2024.</text>
+<rect x="548" y="328" width="72" height="26" rx="13" fill="#fff" stroke="#c9d5de" stroke-width="1.5"/>
+<text x="584" y="347" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#46535e" text-anchor="middle">示意</text>
 </svg>

@@ -4,8 +4,6 @@
 <rect width="640" height="360" fill="#f6f8fa"/>
 <text x="20" y="38" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="700" fill="#1b2a33" text-anchor="start">Why do only a few algae build the Taoyuan reef?</text>
 <text x="20" y="64" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#46535e" text-anchor="start">為什麼桃園藻礁只由少數幾種藻造礁？</text>
-<rect x="548" y="16" width="76" height="28" rx="14" fill="#fff" stroke="#c9d5de" stroke-width="1.5"/>
-<text x="586" y="36" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#46535e" text-anchor="middle">示意</text>
 <rect x="20" y="90" width="176" height="186" rx="12" fill="#fff" stroke="#c9d5de" stroke-width="2"/>
 <text x="108" y="116" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="middle">Species around</text>
 <text x="108" y="138" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="middle">Taiwan</text>
@@ -35,16 +33,20 @@
 <text x="318" y="240" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="middle">Heavy sediment</text>
 <text x="318" y="262" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="middle">acts as a sieve</text>
 <path d="M386 183 H422" stroke="#0b3c5d" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="434" y="90" width="186" height="186" rx="12" fill="#fff" stroke="#CC79A7" stroke-width="3"/>
+<rect x="434" y="90" width="186" height="222" rx="12" fill="#fff" stroke="#CC79A7" stroke-width="3"/>
 <text x="527" y="116" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="middle">Taoyuan reef</text>
 <path d="M446 206 Q470 160 504 168 Q524 150 532 206z" fill="#e7c6db" stroke="#7d3a62" stroke-width="2"/>
 <path d="M522 206 Q546 156 578 168 Q600 160 608 206z" fill="#f3d8a6" stroke="#8a5a00" stroke-width="2"/>
 <rect x="444" y="206" width="166" height="10" fill="#d9ccb4"/>
 <circle cx="488" cy="188" r="11" fill="#CC79A7" stroke="#1b2a33" stroke-width="2"/>
 <rect x="556.32" y="178.32" width="19.36" height="19.36" rx="2" fill="#E69F00" stroke="#1b2a33" stroke-width="2"/>
-<text x="446" y="240" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2a33" text-anchor="start">● <tspan font-style="italic">Harveylithon</tspan> sp.</text>
-<text x="446" y="262" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2a33" text-anchor="start">■ <tspan font-style="italic">Sporolithon</tspan> sp.</text>
-<text x="527" y="300" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2a33" text-anchor="middle">tolerate long burial</text>
+<circle cx="454" cy="234" r="8" fill="#CC79A7" stroke="#1b2a33" stroke-width="2"/>
+<text x="470" y="240" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2a33" text-anchor="start"><tspan font-style="italic">Harveylithon</tspan> sp.</text>
+<rect x="446.96" y="254.96" width="14.08" height="14.08" rx="2" fill="#E69F00" stroke="#1b2a33" stroke-width="2"/>
+<text x="470" y="268" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2a33" text-anchor="start"><tspan font-style="italic">Sporolithon</tspan> sp.</text>
+<text x="527" y="298" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2a33" text-anchor="middle">both tolerate burial</text>
 <line x1="20" y1="322" x2="620" y2="322" stroke="#c9d5de" stroke-width="1.5"/>
-<text x="20" y="346" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">632 specimens DNA-barcoded. Ecosphere 2026. Not to scale.</text>
+<text x="20" y="346" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">632 specimens barcoded. Ecosphere 2026.</text>
+<rect x="548" y="328" width="72" height="26" rx="13" fill="#fff" stroke="#c9d5de" stroke-width="1.5"/>
+<text x="584" y="347" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#46535e" text-anchor="middle">示意</text>
 </svg>

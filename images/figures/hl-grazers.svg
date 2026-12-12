@@ -4,8 +4,6 @@
 <rect width="640" height="360" fill="#f6f8fa"/>
 <text x="20" y="38" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="700" fill="#1b2a33" text-anchor="start">Will grazers eat the seaweed that harms coral?</text>
 <text x="20" y="64" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#46535e" text-anchor="start">海膽和綠蠵龜願意吃傷害珊瑚的海藻嗎？</text>
-<rect x="548" y="16" width="76" height="28" rx="14" fill="#fff" stroke="#c9d5de" stroke-width="1.5"/>
-<text x="586" y="36" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#46535e" text-anchor="middle">示意</text>
 <path d="M288.6666666666667 124 c-4 -14 -14 -18 -16 -32" fill="none" stroke="#a23b5a" stroke-width="3.5" stroke-linecap="round"/>
 <path d="M292.0 124 c0 -16 4 -24 2 -38" fill="none" stroke="#a23b5a" stroke-width="3.5" stroke-linecap="round"/>
 <path d="M295.3333333333333 124 c4 -14 12 -18 16 -30" fill="none" stroke="#a23b5a" stroke-width="3.5" stroke-linecap="round"/>
@@ -59,5 +57,7 @@
 <text x="494" y="272" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start">almost</text>
 <text x="494" y="294" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start">avoided</text>
 <line x1="20" y1="322" x2="620" y2="322" stroke="#c9d5de" stroke-width="1.5"/>
-<text x="20" y="346" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">Feeding trials at Dongsha Atoll. Ecology and Evolution 2024.</text>
+<text x="20" y="346" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">Dongsha Atoll trials. Ecology and Evolution 2024.</text>
+<rect x="548" y="328" width="72" height="26" rx="13" fill="#fff" stroke="#c9d5de" stroke-width="1.5"/>
+<text x="584" y="347" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#46535e" text-anchor="middle">示意</text>
 </svg>
