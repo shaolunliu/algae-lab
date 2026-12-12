@@ -41,6 +41,16 @@ PAGES = [
      "About the Algal Molecular Ecology Lab, Tunghai University: research focus on red algae and current lab members.", "en"),
 ]
 
+# Title band photo and one-line subtitle for each inner page.
+BANDS = {
+    "research": ("images/old-site/home/home-06-algal-reef.jpg", "From acidic hot springs to coral reefs: what we study and why"),
+    "publications": ("images/old-site/publications/pub-field-02-algal-reef-quadrat.jpg", "Journal papers, books and book chapters, 2004 to now"),
+    "outreach": ("images/old-site/publications/pub-field-03-intertidal-ulva-flat.jpg", "科普文章、專家意見與媒體受訪"),
+    "culture-collection": ("images/old-site/culture-collection/culture-01-cyanidiales-habitats-a-g.jpg", "Strains of Cyanidiales and other microalgae from geothermal areas"),
+    "gallery": ("images/old-site/publications/pub-field-09-coral-with-algal-turf.jpg", "Algae we meet in the field and under the microscope"),
+    "about": ("images/old-site/publications/pub-field-01-beach-team.jpg", "Our research focus and the people in the lab"),
+}
+
 JSON_LD = {
     "@context": "https://schema.org",
     "@type": "Person",
@@ -84,21 +94,34 @@ TEMPLATE = """<!DOCTYPE html>
 <header class="site-header">
   <div class="inner">
     <a class="brand" href="index.html"><img src="assets/logo-192.png" alt="Anatomy of Algal Reef logo"><span>藻類分子生態實驗室<small>Algal Molecular Ecology Lab</small></span></a>
-    <nav class="site-nav" aria-label="Main">
-      <ul>
+    <details class="nav-toggle" open>
+      <summary>Menu 選單</summary>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
 {nav}
-      </ul>
-    </nav>
+        </ul>
+      </nav>
+    </details>
   </div>
 </header>
+<script>if (window.matchMedia("(max-width: 760px)").matches) document.querySelector(".nav-toggle").removeAttribute("open");</script>
 {band}<main id="main">
 {body}
 </main>
 <footer class="site-footer">
   <div class="inner">
-    <p>Department of Life Science &amp; Center for Ecology and Environment, Tunghai University, Taiwan</p>
-    <p>Contact: shaolunliu(at)thu.edu.tw · shaolunliu(at)gmail.com</p>
-    <p><a href="https://orcid.org/0000-0002-4936-0459">ORCID</a> · <a href="https://scholar.google.com/citations?user=tdEoWGMAAAAJ&amp;hl=en">Google Scholar</a> · <a href="outreach.html">科普與媒體</a></p>
+    <div>
+      <p class="footer-title">藻類分子生態實驗室<br>Algal Molecular Ecology Lab</p>
+      <p>Department of Life Science &amp; Center for Ecology and Environment, Tunghai University, Taiwan</p>
+    </div>
+    <div>
+      <p class="footer-title">Contact</p>
+      <p>shaolunliu(at)thu.edu.tw<br>shaolunliu(at)gmail.com</p>
+    </div>
+    <div>
+      <p class="footer-title">Links</p>
+      <p><a href="https://orcid.org/0000-0002-4936-0459">ORCID</a><br><a href="https://scholar.google.com/citations?user=tdEoWGMAAAAJ&amp;hl=en">Google Scholar</a><br><a href="outreach.html">科普與媒體</a></p>
+    </div>
   </div>
 </footer>
 </body>
@@ -122,16 +145,38 @@ def enhance_publications(body: str) -> str:
     return body.replace("<!--JUMP-->", menu)
 
 
+def site_stats() -> dict:
+    """Counts shown on the home page, taken from the page sources so they stay true."""
+    pubs = (ROOT / "src" / "publications.html").read_text(encoding="utf-8")
+    journal_part = pubs.split("~Book or Book Chapter~")[0]
+    items = re.findall(r"<li>(.*?)</li>", journal_part, flags=re.S)
+    papers = [i for i in items if "Liu SL" in i]  # English-language journal papers
+    research = (ROOT / "src" / "research.html").read_text(encoding="utf-8")
+    taxa = re.search(r'<ul class="taxa">(.*?)</ul>', research, flags=re.S).group(1).count("<li")
+    themes = research.count('<section class="theme"')
+    outreach = (ROOT / "src" / "outreach.html").read_text(encoding="utf-8")
+    out = sum(block.count("<li") for block in re.findall(r'<ul class="outreach">(.*?)</ul>', outreach, flags=re.S))
+    return {"papers": len(papers), "taxa": taxa, "themes": themes, "outreach": out}
+
+
 def build():
+    stats = site_stats()
     urls = []
     for name, label, band_title, desc, lang in PAGES:
         nav = "\n".join(
             f'        <li><a href="{n}.html"{" aria-current=\"page\"" if n == name else ""}>{html.escape(l)}</a></li>'
             for n, l, *_ in PAGES
         )
-        band = f'<div class="page-title"><h1>{html.escape(band_title)}</h1></div>\n' if band_title else ""
+        band = ""
+        if band_title:
+            img, sub = BANDS.get(name, (None, ""))
+            style = f' style="background-image:url({img})"' if img else ""
+            band = (f'<div class="page-title"{style}><div class="inner"><h1>{html.escape(band_title)}</h1>'
+                    + (f'<p>{html.escape(sub)}</p>' if sub else "") + '</div></div>\n')
         title = SITE_NAME if name == "index" else f"{band_title} | {SITE_NAME}"
         body = (ROOT / "src" / f"{name}.html").read_text(encoding="utf-8").strip()
+        for k, v in stats.items():
+            body = body.replace(f"<!--STAT:{k}-->", str(v))
         if name == "publications":
             body = enhance_publications(body)
         url = BASE_URL if name == "index" else f"{BASE_URL}{name}.html"

@@ -14,15 +14,17 @@
 <meta property="og:image" content="https://shaolunliu.github.io/algae-lab/images/old-site/home/home-06-algal-reef.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="assets/style.css?v=3f7d2004">
+<link rel="stylesheet" href="assets/style.css?v=84bfb759">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
   <div class="inner">
     <a class="brand" href="index.html"><img src="assets/logo-192.png" alt="Anatomy of Algal Reef logo"><span>藻類分子生態實驗室<small>Algal Molecular Ecology Lab</small></span></a>
-    <nav class="site-nav" aria-label="Main">
-      <ul>
+    <details class="nav-toggle" open>
+      <summary>Menu 選單</summary>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
         <li><a href="index.html">Home 首頁</a></li>
         <li><a href="research.html">Research 研究</a></li>
         <li><a href="publications.html">Publications 著作</a></li>
@@ -30,11 +32,13 @@
         <li><a href="culture-collection.html" aria-current="page">Culture Collection</a></li>
         <li><a href="gallery.html">Gallery</a></li>
         <li><a href="about.html">Members 成員</a></li>
-      </ul>
-    </nav>
+        </ul>
+      </nav>
+    </details>
   </div>
 </header>
-<div class="page-title"><h1>Tung-Hai Algal Lab Culture Collection</h1></div>
+<script>if (window.matchMedia("(max-width: 760px)").matches) document.querySelector(".nav-toggle").removeAttribute("open");</script>
+<div class="page-title" style="background-image:url(images/old-site/culture-collection/culture-01-cyanidiales-habitats-a-g.jpg)"><div class="inner"><h1>Tung-Hai Algal Lab Culture Collection</h1><p>Strains of Cyanidiales and other microalgae from geothermal areas</p></div></div>
 <main id="main">
 <h2 style="margin-top:0">Tung-Hai Algal Lab (THAL) Culture Collection</h2>
 
@@ -460,9 +464,18 @@
 </main>
 <footer class="site-footer">
   <div class="inner">
-    <p>Department of Life Science &amp; Center for Ecology and Environment, Tunghai University, Taiwan</p>
-    <p>Contact: shaolunliu(at)thu.edu.tw · shaolunliu(at)gmail.com</p>
-    <p><a href="https://orcid.org/0000-0002-4936-0459">ORCID</a> · <a href="https://scholar.google.com/citations?user=tdEoWGMAAAAJ&amp;hl=en">Google Scholar</a> · <a href="outreach.html">科普與媒體</a></p>
+    <div>
+      <p class="footer-title">藻類分子生態實驗室<br>Algal Molecular Ecology Lab</p>
+      <p>Department of Life Science &amp; Center for Ecology and Environment, Tunghai University, Taiwan</p>
+    </div>
+    <div>
+      <p class="footer-title">Contact</p>
+      <p>shaolunliu(at)thu.edu.tw<br>shaolunliu(at)gmail.com</p>
+    </div>
+    <div>
+      <p class="footer-title">Links</p>
+      <p><a href="https://orcid.org/0000-0002-4936-0459">ORCID</a><br><a href="https://scholar.google.com/citations?user=tdEoWGMAAAAJ&amp;hl=en">Google Scholar</a><br><a href="outreach.html">科普與媒體</a></p>
+    </div>
   </div>
 </footer>
 </body>
