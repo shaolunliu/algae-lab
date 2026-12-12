@@ -1,0 +1,73 @@
+# Algae Molecular Ecology Lab website — maintenance notes
+
+Website of the 藻類分子生態實驗室 Algal Molecular Ecology Lab (PI: 劉少倫 Shao-Lun "Allen" Liu,
+Department of Life Science, Tunghai University). It replaces the old Google Sites site
+(sites.google.com/view/algae-molecular-ecology-lab). The content was copied from that site in
+December 2026; Allen asked that Claude maintain the site from now on.
+
+## How the site is built
+
+- Plain static HTML, served by GitHub Pages from the `main` branch, repository root.
+  `.nojekyll` is there so GitHub serves files as is (no Jekyll).
+- Page bodies live in `src/<page>.html`. `tools/build.py` (Python 3, standard library only) wraps
+  each body in the shared header, navigation and footer and writes `<page>.html` at the root.
+- **Never edit the root `*.html` files by hand.** Edit `src/`, run `python3 tools/build.py`,
+  and commit both `src/` and the generated root files.
+- The navigation list, page titles and the footer text are in `tools/build.py` (`PAGES`, `TEMPLATE`).
+- Styles: `assets/style.css`. Logo and favicon: `assets/logo-192.png`, `assets/favicon.png`
+  (made from `images/old-site/home/home-01-logo.png`).
+
+Pages: `index` (Home), `about`, `publications`, `culture-collection`
+(Tung-Hai Algal Lab Culture Collection), `gallery` (Algae photo gallery).
+
+## Rules for content
+
+- Do not invent research content, numbers, members or papers. Use only what Allen gives or what
+  is already on the site. If something is missing, ask Allen or leave it out.
+- Keep the English and Chinese text as Allen wrote it. For any Chinese text, use Taiwanese wording.
+- Emails are written as `name(at)domain` to reduce spam. Allen wants both the school address
+  (shaolunliu(at)thu.edu.tw) and the Gmail address (shaolunliu(at)gmail.com) listed as lab contacts.
+- Accessibility is required (Allen's rule): large text (base 19–20px), high contrast,
+  colour-blind-safe colours, and never use colour alone to carry meaning (links stay underlined;
+  the current page in the nav is bold and underlined). Any new figure must follow the same rule.
+- Every image needs a meaningful `alt` text.
+
+## Common edits
+
+- **Add a paper:** in `src/publications.html`, add an `<li>` at the top of the right year's
+  `<ul class="pubs">` (add a new `<h2 class="year">` block for a new year, above the older years).
+  Follow the existing format: authors (corresponding author with `*`), year, linked title,
+  journal volume: pages. Mark popular-science pieces with (科普文章) as the old site did.
+- **Lab members:** `src/about.html`, list `Current Lab Members`.
+- **Culture strains:** `src/culture-collection.html`, one `<li>` per strain card.
+- **New photo:** put it under `images/` (resize to at most ~1600 px wide first), then reference it
+  from the page in `src/`.
+
+## Photos
+
+- `images/old-site/` holds the 29 photos taken from the old Google Sites site. `images/old-site/INDEX.md`
+  lists each photo's source page and caption. None of them are the original files: Google Sites only
+  served copies up to 1280 px wide. If Allen provides originals, replace the files with the same names.
+- The 12 field photos on the Publications page had no captions on the old site; their `alt` texts
+  were written from what the pictures show and have not been checked by Allen.
+
+## Known gaps (as of 2026-12-12)
+
+- The old site's page-header banner photos (Home divers, Publications intertidal, Culture Collection
+  rock wall, About/Gallery coral reef) were CSS backgrounds and were not saved; the new site uses a
+  plain title band instead, and the Home hero uses `home-07-intertidal-survey-divers.jpg`.
+- Many older paper links point to PDFs on `algae.thu.edu.tw/lab/publications/`, copied as they were
+  on the old site. Check that they still open before relying on them.
+- No custom domain is set up.
+
+## Publishing
+
+GitHub Pages serves the `gh-pages` branch (pushing that branch is what switched Pages on, because
+this session could not change repository settings). Work on `main`, then publish with:
+
+    python3 tools/build.py
+    git add -A && git commit -m "..."
+    git push origin main main:gh-pages
+
+If Allen later switches Pages to serve `main` in Settings > Pages, the `main:gh-pages` push is no
+longer needed. Live site: https://shaolunliu.github.io/algae-lab/
