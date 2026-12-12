@@ -279,3 +279,13 @@ a.card .pair img { aspect-ratio: 2 / 3 !important; }
 .strain-table td:nth-child(3) { min-width: 15rem; }
 .strain-table td:last-child { min-width: 11rem; }
 .strain-table td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* Section I table: fixed column widths so all 7 columns fit on a laptop */
+.strain-table.cols7 { table-layout: fixed; min-width: 66rem; }
+.strain-table.cols7 thead th:nth-child(1) { width: 9%; }
+.strain-table.cols7 thead th:nth-child(2) { width: 16%; }
+.strain-table.cols7 thead th:nth-child(3) { width: 20%; }
+.strain-table.cols7 thead th:nth-child(4) { width: 14%; }
+.strain-table.cols7 thead th:nth-child(5) { width: 11%; }
+.strain-table.cols7 thead th:nth-child(6) { width: 8%; }
+.strain-table.cols7 thead th:nth-child(7) { width: 22%; }
+.strain-table.cols7 thead th:nth-child(5), .strain-table.cols7 thead th:nth-child(6) { text-align: right; }
