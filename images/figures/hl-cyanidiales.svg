@@ -12,26 +12,26 @@
 <rect x="236" y="72" width="384" height="98" rx="20" fill="#fff" fill-opacity=".96" stroke="#15232c" stroke-width="1.6"/>
 <text x="428.0" y="96" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle">Known species: at least 21</text>
 <text x="428.0" y="117" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">single-celled red algae in two clades</text>
-<circle cx="268" cy="142" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
-<path d="M262.8 141.2 A5.4 5.4 0 1 0 273.2 141.2 Q268 144.6 262.8 141.2z" fill="#5aa9d6"/>
-<circle cx="285" cy="148" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
-<path d="M279.8 147.2 A5.4 5.4 0 1 0 290.2 147.2 Q285 150.6 279.8 147.2z" fill="#5aa9d6"/>
-<circle cx="302" cy="142" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
-<path d="M296.8 141.2 A5.4 5.4 0 1 0 307.2 141.2 Q302 144.6 296.8 141.2z" fill="#5aa9d6"/>
-<circle cx="319" cy="148" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
-<path d="M313.8 147.2 A5.4 5.4 0 1 0 324.2 147.2 Q319 150.6 313.8 147.2z" fill="#5aa9d6"/>
-<text x="342" y="146" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">C clade</text>
-<text x="342" y="164" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#3f4c56" text-anchor="start">several genera</text>
-<circle cx="438" cy="142" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
-<path d="M432.8 141.2 A5.4 5.4 0 1 0 443.2 141.2 Q438 144.6 432.8 141.2z" fill="#7cc49e"/>
-<circle cx="455" cy="148" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
-<path d="M449.8 147.2 A5.4 5.4 0 1 0 460.2 147.2 Q455 150.6 449.8 147.2z" fill="#7cc49e"/>
-<circle cx="472" cy="142" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
-<path d="M466.8 141.2 A5.4 5.4 0 1 0 477.2 141.2 Q472 144.6 466.8 141.2z" fill="#7cc49e"/>
-<circle cx="489" cy="148" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
-<path d="M483.8 147.2 A5.4 5.4 0 1 0 494.2 147.2 Q489 150.6 483.8 147.2z" fill="#7cc49e"/>
-<text x="512" y="146" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">G clade</text>
-<text x="512" y="164" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#3f4c56" text-anchor="start"><tspan font-style="italic">Galdieria</tspan></text>
+<circle cx="254" cy="142" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
+<path d="M248.8 141.2 A5.4 5.4 0 1 0 259.2 141.2 Q254 144.6 248.8 141.2z" fill="#5aa9d6"/>
+<circle cx="269" cy="148" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
+<path d="M263.8 147.2 A5.4 5.4 0 1 0 274.2 147.2 Q269 150.6 263.8 147.2z" fill="#5aa9d6"/>
+<circle cx="284" cy="142" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
+<path d="M278.8 141.2 A5.4 5.4 0 1 0 289.2 141.2 Q284 144.6 278.8 141.2z" fill="#5aa9d6"/>
+<circle cx="299" cy="148" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
+<path d="M293.8 147.2 A5.4 5.4 0 1 0 304.2 147.2 Q299 150.6 293.8 147.2z" fill="#5aa9d6"/>
+<text x="316" y="146" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">C clade</text>
+<text x="316" y="164" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#3f4c56" text-anchor="start">several genera</text>
+<circle cx="452" cy="142" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
+<path d="M446.8 141.2 A5.4 5.4 0 1 0 457.2 141.2 Q452 144.6 446.8 141.2z" fill="#7cc49e"/>
+<circle cx="467" cy="148" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
+<path d="M461.8 147.2 A5.4 5.4 0 1 0 472.2 147.2 Q467 150.6 461.8 147.2z" fill="#7cc49e"/>
+<circle cx="482" cy="142" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
+<path d="M476.8 141.2 A5.4 5.4 0 1 0 487.2 141.2 Q482 144.6 476.8 141.2z" fill="#7cc49e"/>
+<circle cx="497" cy="148" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
+<path d="M491.8 147.2 A5.4 5.4 0 1 0 502.2 147.2 Q497 150.6 491.8 147.2z" fill="#7cc49e"/>
+<text x="514" y="146" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">G clade</text>
+<text x="514" y="164" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#3f4c56" text-anchor="start"><tspan font-style="italic">Galdieria</tspan></text>
 <text x="342" y="170" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="start"></text>
 <path d="M20 185.0 H574 V174.8 L620 202 L574 229.2 V219.0 H20z" fill="url(#heat)" fill-opacity=".9"/>
 <text x="297.0" y="209" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#15232c" text-anchor="middle">Tolerates more heat</text>

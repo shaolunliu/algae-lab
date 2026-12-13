@@ -27,7 +27,7 @@
 <path d="M288 314.9 L294.8 326.9 L281.2 326.9z" fill="#009E73" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
 <text x="314" y="290" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#3f4c56" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Luzon</text>
 <text x="340" y="172" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#3f4c56" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Taiwan</text>
-<text x="598" y="94" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#3f4c56" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Japan</text>
+<text x="566" y="94" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#3f4c56" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Japan</text>
 <path d="M236 99 L312 160" stroke="#7d8a94" stroke-width="1.4" stroke-dasharray="4 4"/>
 <rect x="16" y="74" width="220" height="50" rx="25" fill="#c6e3f4" stroke="#fff" stroke-width="2"/>
 <rect x="33.0" y="92.0" width="14.1" height="14.1" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
