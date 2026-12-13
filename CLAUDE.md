@@ -128,3 +128,6 @@ longer needed. Live site: https://shaolunliu.github.io/algae-lab/
 - `tools/citation_stats.py` reads total citations and h-index from OpenAlex (by ORCID) and writes `src/citation-stats.json`; it refuses a drop of more than 20%.
 - `.github/workflows/citation-stats.yml` runs it every Monday 01:30 UTC, rebuilds and publishes. A copy lives on the default branch `old-site-photos` so the schedule fires.
 - `build.py` `citation_box()` puts the numbers under the Publications lead paragraph, with one source line. Keep site text short: Allen asked for concise, no explanatory filler (2026-12-13).
+
+### Google Search Console
+- `googleff15640fe49af2b4.html` at the repo root verifies the site in Allen's Search Console (2026-12-13). Never delete or rename it. The sitemap to submit is `sitemap.xml`.
