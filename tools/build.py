@@ -198,6 +198,60 @@ def citation_box() -> str:
         '</section>\n'
     )
 
+# Genus names to set in italics in paper titles (with their species epithet and
+# abbreviated forms like "V. verviridis"). Add a genus here when a new paper names one.
+GENERA = """Actinotrichia Arabidopsis Bangia Bangiadulcis Batrachospermum Compsopogon
+Cyanidiococcus Cyanidiofrigus Cyanidioschyzon Cyanidium Dichotomaria Galaxaura Galdieria
+Gelidiophycus Halimeda Harveylithon Homoeostrichus Kumanoa Mastocarpus Monoraphidium
+Montagnia Ophiocordyceps Peyssonnelia Ramicrusta Scinaia Sporolithon Synechococcus
+Synechoccocus Thalassia Tricleocarpa Ulva Virescentia Visia Youngmenphycus""".split()
+_NOT_EPITHET = {"sp", "spp", "gen", "et", "nov", "var", "in", "from", "and", "with", "on", "of",
+                "to", "the", "at", "a", "as", "by", "across", "along", "within", "is", "are"}
+_GENUS_RE = re.compile(r"\b(" + "|".join(sorted(GENERA, key=len, reverse=True)) + r")\b(\s+([a-z][a-z-]+))?")
+_ABBR_RE = re.compile(r"\b([A-Z])\.\s([a-z][a-z-]{3,})\b")
+
+
+def _italicize_text(text: str) -> str:
+    seen = set()
+
+    def genus(m):
+        seen.add(m.group(1)[0])
+        if m.group(3) and m.group(3) not in _NOT_EPITHET:
+            return f"<i>{m.group(1)}{m.group(2)}</i>"
+        return f"<i>{m.group(1)}</i>" + (m.group(2) or "")
+
+    text = _GENUS_RE.sub(genus, text)
+
+    def abbr(m):
+        if m.group(1) in seen and m.group(2) not in _NOT_EPITHET:
+            return f"<i>{m.group(0)}</i>"
+        return m.group(0)
+
+    return _ABBR_RE.sub(abbr, text)
+
+
+def italicize_taxa(body: str) -> str:
+    """Italicize scientific names in each list item, in text only, never inside tags or existing <i>."""
+    def item(m):
+        parts = re.split(r"(<[^>]+>)", m.group(0))
+        depth, out, buf = 0, [], ""
+        for part in parts:
+            if part.startswith("<"):
+                if buf:
+                    out.append(_italicize_text(buf) if depth == 0 else buf)
+                    buf = ""
+                if re.match(r"<i\b", part):
+                    depth += 1
+                elif part == "</i>":
+                    depth = max(0, depth - 1)
+                out.append(part)
+            else:
+                buf += part
+        if buf:
+            out.append(_italicize_text(buf) if depth == 0 else buf)
+        return "".join(out)
+    return re.sub(r"<li\b.*?</li>", item, body, flags=re.S)
+
 
 def enhance_publications(body: str) -> str:
     # Bold the PI's name in author lists so it stands out when scanning.
@@ -254,6 +308,8 @@ def build():
             body = enhance_publications(body)
         if name == "index":
             body = body.replace("<!--LATEST-->", latest_papers())
+        if name in ("publications", "index", "research"):
+            body = italicize_taxa(body)
         url = BASE_URL if name == "index" else f"{BASE_URL}{name}.html"
         jsonld = ""
         if name == "index":

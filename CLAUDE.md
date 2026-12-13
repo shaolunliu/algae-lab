@@ -131,3 +131,5 @@ longer needed. Live site: https://shaolunliu.github.io/algae-lab/
 
 ### Google Search Console
 - `googleff15640fe49af2b4.html` at the repo root verifies the site in Allen's Search Console (2026-12-13). Never delete or rename it. The sitemap to submit is `sitemap.xml`.
+
+- Scientific names in paper titles are italicized at build time (`GENERA` in `tools/build.py`). When a new paper names a genus not in that list, add it there.
