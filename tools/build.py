@@ -194,8 +194,8 @@ def citation_box() -> str:
         f'    <li><strong>{st["citations"]:,}</strong> citations <span lang="zh-Hant">總引用數</span></li>\n'
         f'    <li><strong>{st["h_index"]}</strong> h-index</li>\n'
         '  </ul>\n'
-        f'  <p>Counted by <a href="{oa}">OpenAlex</a>, an open index of scholarly papers, and updated every week '
-        f'(last change {when}). Google Scholar also counts theses, reports and other sources, so its numbers are '
+        f'  <p>Counted by <a href="{oa}">OpenAlex</a>, an open index of scholarly papers, and checked every week. '
+        f'Last updated {when}. Google Scholar also counts theses, reports and other sources, so its numbers are '
         f'usually higher. <a href="{SCHOLAR_URL}">See the Google Scholar profile</a>.</p>\n'
         '</section>\n'
     )
