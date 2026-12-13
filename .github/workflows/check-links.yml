@@ -1,0 +1,52 @@
+# On the 1st of every month, opens every outside link on the website (papers,
+# 科普 articles, profiles) and opens a GitHub issue that lists the broken ones, so Allen
+# gets a notification. If a later check finds no broken links, the issue is closed.
+#
+# Scheduled workflows only run from the repository's default branch, so a copy of this
+# file also lives on that branch. Both copies always check out main.
+name: Monthly link check
+
+on:
+  schedule:
+    - cron: "0 1 1 * *"   # 1st of each month, 01:00 UTC = 09:00 Taiwan time
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TITLE: 網站有失效的連結
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check links
+        id: check
+        run: python3 tools/check_links.py --report /tmp/report.md
+      - name: Report
+        run: |
+          gh label create broken-links --color B60205 --description "每月連結檢查找到失效連結" --force >/dev/null 2>&1 || true
+          num=$(gh issue list --label broken-links --state open --json number --jq '.[0].number')
+          if [ "${{ steps.check.outputs.broken }}" != "0" ]; then
+            {
+              echo "@${GITHUB_REPOSITORY_OWNER} 每月連結檢查（$(date -u +%Y-%m-%d)）找到失效的連結。可以把這則通知轉給 Claude，請它找新網址或拿掉。"
+              echo
+              cat /tmp/report.md
+            } > /tmp/body.md
+            if [ -n "$num" ]; then
+              gh issue comment "$num" --body-file /tmp/body.md
+            else
+              gh issue create --title "$TITLE" --label broken-links --body-file /tmp/body.md
+            fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "$(date -u +%Y-%m-%d) 再檢查一次，已經沒有失效的連結。"
+          fi
+          cat /tmp/report.md >> "$GITHUB_STEP_SUMMARY"
