@@ -1,46 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
-<title id="t">Who can live in a hot, acidic spring?</title><desc id="d">Schematic. Left, a steaming acidic hot spring with single-celled red algae. Right, the class Cyanidiophyceae has at least 21 species in two clades, C and G, and the new genus Cyanidiofrigus, described in 2024, is a highly divergent lineage that tolerates less heat than known species.</desc>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0b3c5d"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0072B2"/></marker></defs>
-<rect width="640" height="360" fill="#f6f8fa"/>
-<text x="20" y="38" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="700" fill="#1b2a33" text-anchor="start">Who can live in a hot, acidic spring?</text>
-<text x="20" y="64" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#46535e" text-anchor="start">誰能住在又熱又酸的溫泉裡？</text>
-<path d="M20 262 Q24 230 52 226 H168 Q196 230 200 262z" fill="#d9ccb4" stroke="#7a6748" stroke-width="2"/>
-<ellipse cx="110" cy="236" rx="78" ry="15" fill="#56B4E9" stroke="#0b3c5d" stroke-width="2"/>
-<path d="M72 214 c-8 -9 8 -13 0 -22 c-8 -9 8 -13 0 -22" fill="none" stroke="#8f9aa3" stroke-width="3" stroke-linecap="round"/>
-<path d="M102 214 c-8 -9 8 -13 0 -22 c-8 -9 8 -13 0 -22" fill="none" stroke="#8f9aa3" stroke-width="3" stroke-linecap="round"/>
-<path d="M132 214 c-8 -9 8 -13 0 -22 c-8 -9 8 -13 0 -22" fill="none" stroke="#8f9aa3" stroke-width="3" stroke-linecap="round"/>
-<path d="M160 214 c-8 -9 8 -13 0 -22 c-8 -9 8 -13 0 -22" fill="none" stroke="#8f9aa3" stroke-width="3" stroke-linecap="round"/>
-<circle cx="80" cy="236" r="5" fill="#009E73" stroke="#04583f" stroke-width="1.5"/>
-<circle cx="102" cy="240" r="5" fill="#009E73" stroke="#04583f" stroke-width="1.5"/>
-<circle cx="126" cy="233" r="5" fill="#009E73" stroke="#04583f" stroke-width="1.5"/>
-<circle cx="146" cy="239" r="5" fill="#009E73" stroke="#04583f" stroke-width="1.5"/>
-<circle cx="64" cy="240" r="5" fill="#009E73" stroke="#04583f" stroke-width="1.5"/>
-<text x="110" y="288" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="middle">Acidic hot spring</text>
-<text x="110" y="310" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#46535e" text-anchor="middle">single-celled red algae</text>
-<circle cx="48" cy="114" r="5" fill="#009E73" stroke="#04583f" stroke-width="1.5"/>
-<text x="60" y="120" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">= one cell</text>
-<text x="232" y="104" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2a33" text-anchor="start">Cyanidiophyceae</text>
-<text x="232" y="128" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#46535e" text-anchor="start">深藍紅藻綱</text>
-<rect x="232" y="142" width="168" height="60" rx="10" fill="#fff" stroke="#1b2a33" stroke-width="2"/>
-<text x="316" y="168" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2a33" text-anchor="middle">C clade</text>
-<text x="316" y="192" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="middle">several genera</text>
-<rect x="232" y="214" width="168" height="60" rx="10" fill="#fff" stroke="#1b2a33" stroke-width="2"/>
-<text x="316" y="240" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2a33" text-anchor="middle">G clade</text>
-<text x="316" y="264" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="middle"><tspan font-style="italic">Galdieria</tspan> only</text>
-<text x="316" y="306" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2a33" text-anchor="middle">at least 21 species</text>
-<rect x="418" y="92" width="202" height="220" rx="12" fill="#fff" stroke="#0072B2" stroke-width="3"/>
-<text x="519" y="122" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="middle">New genus, 2024</text>
-<text x="519" y="150" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2a33" text-anchor="middle" font-style="italic">Cyanidiofrigus</text>
-<text x="519" y="176" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="middle">a highly divergent</text>
-<text x="519" y="196" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="middle">lineage</text>
-<rect x="438" y="214" width="16" height="64" rx="8" fill="#fff" stroke="#1b2a33" stroke-width="2"/>
-<circle cx="446" cy="284" r="12" fill="#D55E00" stroke="#1b2a33" stroke-width="2"/>
-<rect x="442" y="258" width="8" height="22" fill="#D55E00"/>
-<text x="470" y="236" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2a33" text-anchor="start">tolerates</text>
-<text x="470" y="260" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start">less heat than</text>
-<text x="470" y="284" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2a33" text-anchor="start">known species</text>
-<line x1="20" y1="322" x2="620" y2="322" stroke="#c9d5de" stroke-width="1.5"/>
-<text x="20" y="346" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">Phycologia 2024. Not to scale.</text>
-<rect x="548" y="328" width="72" height="26" rx="13" fill="#fff" stroke="#c9d5de" stroke-width="1.5"/>
-<text x="584" y="347" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#46535e" text-anchor="middle">示意</text>
+<title id="t">Who can live in a hot, acidic spring?</title><desc id="d">Schematic. Single-celled red algae of the class Cyanidiophyceae live in hot, acidic springs. Known species, at least 21 in two clades (C clade with several genera, and the G clade, Galdieria only), tolerate more heat. The new genus Cyanidiofrigus, described in 2024, is a highly divergent lineage that tolerates less heat.</desc>
+<defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef8fb"/><stop offset="1" stop-color="#d7edf4"/></linearGradient><linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9dd3bb"/><stop offset="1" stop-color="#7fb6d6"/></linearGradient><linearGradient id="heat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9cc9e6"/><stop offset="1" stop-color="#f2b36b"/></linearGradient><linearGradient id="sed" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e3d3ad"/><stop offset="1" stop-color="#d7b8cf"/></linearGradient><linearGradient id="kuro" gradientUnits="userSpaceOnUse" x1="200" y1="340" x2="600" y2="90"><stop offset="0" stop-color="#9dd3bb"/><stop offset="1" stop-color="#5fa3cf"/></linearGradient><linearGradient id="ccc" gradientUnits="userSpaceOnUse" x1="150" y1="80" x2="230" y2="250"><stop offset="0" stop-color="#7fb6d6"/><stop offset="1" stop-color="#5dbb8f"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#sea)"/>
+<path d="M418 318 Q424 268 470 262 H578 Q616 268 620 318z" fill="#efe3b8" stroke="#8a7650" stroke-width="1.6"/>
+<ellipse cx="520" cy="276" rx="80" ry="13" fill="#bfe1ee" stroke="#5f8ea6" stroke-width="1.6"/>
+<path d="M476 256 c-7 -8 7 -12 0 -20 c-7 -8 7 -12 0 -20" fill="none" stroke="#9aa6ae" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M508 256 c-7 -8 7 -12 0 -20 c-7 -8 7 -12 0 -20" fill="none" stroke="#9aa6ae" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M540 256 c-7 -8 7 -12 0 -20 c-7 -8 7 -12 0 -20" fill="none" stroke="#9aa6ae" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M572 256 c-7 -8 7 -12 0 -20 c-7 -8 7 -12 0 -20" fill="none" stroke="#9aa6ae" stroke-width="2.6" stroke-linecap="round"/>
+<text x="520" y="306" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#3f4c56" text-anchor="middle">acidic hot spring</text>
+<rect x="236" y="72" width="384" height="98" rx="20" fill="#fff" fill-opacity=".96" stroke="#15232c" stroke-width="1.6"/>
+<text x="428.0" y="96" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle">Known species: at least 21</text>
+<text x="428.0" y="117" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">single-celled red algae in two clades</text>
+<circle cx="268" cy="142" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
+<path d="M262.8 141.2 A5.4 5.4 0 1 0 273.2 141.2 Q268 144.6 262.8 141.2z" fill="#5aa9d6"/>
+<circle cx="285" cy="148" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
+<path d="M279.8 147.2 A5.4 5.4 0 1 0 290.2 147.2 Q285 150.6 279.8 147.2z" fill="#5aa9d6"/>
+<circle cx="302" cy="142" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
+<path d="M296.8 141.2 A5.4 5.4 0 1 0 307.2 141.2 Q302 144.6 296.8 141.2z" fill="#5aa9d6"/>
+<circle cx="319" cy="148" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
+<path d="M313.8 147.2 A5.4 5.4 0 1 0 324.2 147.2 Q319 150.6 313.8 147.2z" fill="#5aa9d6"/>
+<text x="342" y="152" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">C clade</text>
+<text x="342" y="152" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="start"></text>
+<circle cx="438" cy="142" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
+<path d="M432.8 141.2 A5.4 5.4 0 1 0 443.2 141.2 Q438 144.6 432.8 141.2z" fill="#7cc49e"/>
+<circle cx="455" cy="148" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
+<path d="M449.8 147.2 A5.4 5.4 0 1 0 460.2 147.2 Q455 150.6 449.8 147.2z" fill="#7cc49e"/>
+<circle cx="472" cy="142" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
+<path d="M466.8 141.2 A5.4 5.4 0 1 0 477.2 141.2 Q472 144.6 466.8 141.2z" fill="#7cc49e"/>
+<circle cx="489" cy="148" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
+<path d="M483.8 147.2 A5.4 5.4 0 1 0 494.2 147.2 Q489 150.6 483.8 147.2z" fill="#7cc49e"/>
+<text x="512" y="146" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">G clade</text>
+<text x="512" y="164" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#3f4c56" text-anchor="start"><tspan font-style="italic">Galdieria</tspan></text>
+<text x="342" y="170" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="start"></text>
+<path d="M20 185.0 H574 V174.8 L620 202 L574 229.2 V219.0 H20z" fill="url(#heat)" fill-opacity=".9"/>
+<text x="297.0" y="209" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#15232c" text-anchor="middle">Tolerates more heat</text>
+<rect x="20" y="232" width="384" height="86" rx="20" fill="#fff" fill-opacity=".96" stroke="#15232c" stroke-width="1.6"/>
+<circle cx="50" cy="274" r="8.5" fill="#fff" stroke="#8a3a68" stroke-width="1.6"/>
+<path d="M44.0 273.1 A6.1 6.1 0 1 0 56.0 273.1 Q50 277.0 44.0 273.1z" fill="#e7a2c6"/>
+<circle cx="69" cy="282" r="8.5" fill="#fff" stroke="#8a3a68" stroke-width="1.6"/>
+<path d="M63.0 281.1 A6.1 6.1 0 1 0 75.0 281.1 Q69 285.0 63.0 281.1z" fill="#e7a2c6"/>
+<circle cx="88" cy="274" r="8.5" fill="#fff" stroke="#8a3a68" stroke-width="1.6"/>
+<path d="M82.0 273.1 A6.1 6.1 0 1 0 94.0 273.1 Q88 277.0 82.0 273.1z" fill="#e7a2c6"/>
+<text x="118" y="258" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="start"><tspan font-style="italic">Cyanidiofrigus</tspan>, new genus, 2024</text>
+<text x="118" y="281" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="start">a highly divergent lineage</text>
+<text x="118" y="302" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="start">that tolerates less heat</text>
+<text x="20" y="348" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#3f4c56" text-anchor="start">Phycologia 2024. Not to scale.</text>
+<rect x="560" y="330" width="62" height="24" rx="12" fill="#fff" stroke="#aebbc4" stroke-width="1.4"/>
+<text x="591" y="348" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#3f4c56" text-anchor="middle">示意</text>
+<text x="20" y="33" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="700" fill="#15232c" text-anchor="start">Who can live in a hot, acidic spring?</text>
+<text x="20" y="57" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#3f4c56" text-anchor="start">誰能住在又熱又酸的溫泉裡？</text>
 </svg>

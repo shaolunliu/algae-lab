@@ -1,47 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
 <title id="t">What split one seaweed into three lineages?</title><desc id="d">Schematic map, not to scale, of the northern Philippines, Taiwan and southern Japan with the Kuroshio Current flowing north. In the red alga Dichotomaria elegans, lineage 1 (circles) is restricted to the northern Philippines and southern Taiwan, lineage 2 (squares) ranges north along the Kuroshio, and lineage 3 (triangles) is in southeast Luzon. Two lineages split about 3.7 million years ago.</desc>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0b3c5d"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0072B2"/></marker></defs>
-<rect width="640" height="360" fill="#f6f8fa"/>
-<text x="20" y="38" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="700" fill="#1b2a33" text-anchor="start">What split one seaweed into three lineages?</text>
-<text x="20" y="64" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#46535e" text-anchor="start">台灣隆起與黑潮如何讓一種海藻分化出不同譜系？</text>
-<rect x="20" y="80" width="300" height="236" rx="10" fill="#dcecf6"/>
-<path d="M60 296 Q58 252 84 236 Q104 228 112 252 Q118 280 104 304z" fill="#e3d6bd" stroke="#7a6748" stroke-width="2"/>
-<path d="M150 214 Q140 186 152 162 Q164 146 170 168 Q176 196 160 220z" fill="#e3d6bd" stroke="#7a6748" stroke-width="2"/>
-<path d="M244 110 Q268 96 300 100 L304 116 Q274 118 252 124z" fill="#e3d6bd" stroke="#7a6748" stroke-width="2"/>
-<ellipse cx="196" cy="150" rx="5" ry="3" fill="#e3d6bd" stroke="#7a6748" stroke-width="1.5"/>
-<ellipse cx="210" cy="140" rx="5" ry="3" fill="#e3d6bd" stroke="#7a6748" stroke-width="1.5"/>
-<ellipse cx="224" cy="130" rx="5" ry="3" fill="#e3d6bd" stroke="#7a6748" stroke-width="1.5"/>
-<ellipse cx="238" cy="120" rx="5" ry="3" fill="#e3d6bd" stroke="#7a6748" stroke-width="1.5"/>
-<text x="40" y="232" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">Luzon</text>
-<text x="110" y="154" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">Taiwan</text>
-<text x="250" y="98" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">Japan</text>
-<path d="M132 300 C150 270, 186 236, 184 196 C182 166, 214 140, 262 136" fill="none" stroke="#0072B2" stroke-width="7" stroke-linecap="round" opacity=".85" marker-end="url(#ahb)"/>
-<text x="200" y="262" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2a33" text-anchor="start">Kuroshio</text>
-<circle cx="98" cy="236" r="8" fill="#D55E00" stroke="#1b2a33" stroke-width="2"/>
-<circle cx="88" cy="262" r="8" fill="#D55E00" stroke="#1b2a33" stroke-width="2"/>
-<circle cx="158" cy="212" r="8" fill="#D55E00" stroke="#1b2a33" stroke-width="2"/>
-<rect x="174.96" y="180.96" width="14.08" height="14.08" rx="2" fill="#56B4E9" stroke="#1b2a33" stroke-width="2"/>
-<rect x="206.96" y="142.96" width="14.08" height="14.08" rx="2" fill="#56B4E9" stroke="#1b2a33" stroke-width="2"/>
-<rect x="256.96" y="104.96" width="14.08" height="14.08" rx="2" fill="#56B4E9" stroke="#1b2a33" stroke-width="2"/>
-<rect x="182.96" y="160.96" width="14.08" height="14.08" rx="2" fill="#56B4E9" stroke="#1b2a33" stroke-width="2"/>
-<path d="M112 281.2 L120.4 296.0 L103.6 296.0z" fill="#009E73" stroke="#1b2a33" stroke-width="2" stroke-linejoin="round"/>
-<path d="M124 293.2 L132.4 308.0 L115.6 308.0z" fill="#009E73" stroke="#1b2a33" stroke-width="2" stroke-linejoin="round"/>
-<circle cx="352" cy="94" r="10" fill="#D55E00" stroke="#1b2a33" stroke-width="2"/>
-<text x="372" y="100" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2a33" text-anchor="start">Lineage 1</text>
-<text x="372" y="122" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">N Philippines and</text>
-<text x="372" y="142" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">S Taiwan only</text>
-<rect x="343.2" y="149.2" width="17.6" height="17.6" rx="2" fill="#56B4E9" stroke="#1b2a33" stroke-width="2"/>
-<text x="372" y="164" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2a33" text-anchor="start">Lineage 2</text>
-<text x="372" y="186" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">wide range north</text>
-<text x="372" y="206" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">along the Kuroshio</text>
-<path d="M352 211.0 L362.5 229.5 L341.5 229.5z" fill="#009E73" stroke="#1b2a33" stroke-width="2" stroke-linejoin="round"/>
-<text x="372" y="228" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2a33" text-anchor="start">Lineage 3</text>
-<text x="372" y="250" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">southeast</text>
-<text x="372" y="270" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start">Luzon</text>
-<text x="340" y="294" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2a33" text-anchor="start">Two lineages split about</text>
-<text x="340" y="314" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2a33" text-anchor="start">3.7 million years ago</text>
-<line x1="20" y1="322" x2="620" y2="322" stroke="#c9d5de" stroke-width="1.5"/>
-<text x="20" y="346" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#46535e" text-anchor="start"><tspan font-style="italic">Dichotomaria elegans</tspan>. Front. Ecol. Evol. 2024.</text>
-<rect x="548" y="328" width="72" height="26" rx="13" fill="#fff" stroke="#c9d5de" stroke-width="1.5"/>
-<text x="584" y="347" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#46535e" text-anchor="middle">示意</text>
+<defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef8fb"/><stop offset="1" stop-color="#d7edf4"/></linearGradient><linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9dd3bb"/><stop offset="1" stop-color="#7fb6d6"/></linearGradient><linearGradient id="heat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9cc9e6"/><stop offset="1" stop-color="#f2b36b"/></linearGradient><linearGradient id="sed" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e3d3ad"/><stop offset="1" stop-color="#d7b8cf"/></linearGradient><linearGradient id="kuro" gradientUnits="userSpaceOnUse" x1="200" y1="340" x2="600" y2="90"><stop offset="0" stop-color="#9dd3bb"/><stop offset="1" stop-color="#5fa3cf"/></linearGradient><linearGradient id="ccc" gradientUnits="userSpaceOnUse" x1="150" y1="80" x2="230" y2="250"><stop offset="0" stop-color="#7fb6d6"/><stop offset="1" stop-color="#5dbb8f"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#sea)"/>
+<path d="M150 360 Q140 318 160 292 Q176 270 196 282 Q212 298 206 326 Q214 344 224 360z" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
+<path d="M264 232 Q252 198 262 168 Q274 144 284 162 Q294 196 280 236 Q274 250 264 232z" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
+<ellipse cx="318" cy="150" rx="6" ry="3.5" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
+<ellipse cx="342" cy="138" rx="6" ry="3.5" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
+<ellipse cx="366" cy="126" rx="6" ry="3.5" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
+<ellipse cx="390" cy="114" rx="6" ry="3.5" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
+<ellipse cx="414" cy="102" rx="6" ry="3.5" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
+<ellipse cx="438" cy="90" rx="6" ry="3.5" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
+<path d="M470 82 Q500 66 540 70 Q574 72 600 64 L640 60 V100 Q600 106 566 100 Q526 98 494 104 Q472 104 470 82z" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
+<text x="162" y="322" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#3f4c56" text-anchor="start">Luzon</text>
+<text x="296" y="228" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#3f4c56" text-anchor="start">Taiwan</text>
+<text x="560" y="92" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#3f4c56" text-anchor="start">Japan</text>
+<path d="M236 350 C250 300, 286 268, 316 236 C350 200, 410 170, 470 146 C520 126, 560 118, 600 114" fill="none" stroke="url(#kuro)" stroke-width="22" stroke-linecap="butt" opacity=".85"/>
+<path d="M596 98 L630 114 L596 130z" fill="#5fa3cf" opacity=".9"/>
+<text x="412" y="214" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#15232c" text-anchor="middle">Kuroshio Current</text>
+<circle cx="186" cy="300" r="6.5" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
+<circle cx="196" cy="318" r="6.5" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
+<circle cx="270" cy="226" r="6.5" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
+<circle cx="262" cy="214" r="6.5" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
+<rect x="280.3" y="170.3" width="11.4" height="11.4" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<rect x="324.3" y="138.3" width="11.4" height="11.4" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<rect x="372.3" y="114.3" width="11.4" height="11.4" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<rect x="482.3" y="86.3" width="11.4" height="11.4" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<rect x="530.3" y="76.3" width="11.4" height="11.4" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<path d="M214 332.9 L220.8 344.9 L207.2 344.9z" fill="#009E73" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M204 342.9 L210.8 354.9 L197.2 354.9z" fill="#009E73" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="16" y="190" width="208" height="50" rx="25" fill="#f6c9ad" stroke="#fff" stroke-width="2"/>
+<circle cx="40" cy="215" r="8" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
+<text x="56" y="210" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">Lineage 1</text>
+<text x="56" y="230" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="start">N Philippines, S Taiwan</text>
+<rect x="16" y="262" width="130" height="50" rx="25" fill="#bfe6d3" stroke="#fff" stroke-width="2"/>
+<path d="M40 279.2 L48.4 294.0 L31.6 294.0z" fill="#009E73" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="56" y="282" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">Lineage 3</text>
+<text x="56" y="302" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="start">SE Luzon</text>
+<rect x="300" y="64" width="166" height="50" rx="25" fill="#c6e3f4" stroke="#fff" stroke-width="2"/>
+<rect x="317.0" y="82.0" width="14.1" height="14.1" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<text x="340" y="84" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">Lineage 2</text>
+<text x="340" y="104" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="start">north with the current</text>
+<rect x="426" y="232" width="194" height="88" rx="20" fill="#fff" fill-opacity=".96" stroke="#15232c" stroke-width="1.6"/>
+<text x="523" y="254" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="middle"><tspan font-style="italic">Dichotomaria elegans</tspan></text>
+<text x="523" y="276" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">two lineages split</text>
+<text x="523" y="298" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">about 3.7 million</text>
+<text x="523" y="316" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">years ago</text>
+<text x="20" y="348" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#3f4c56" text-anchor="start">Front. Ecol. Evol. 2024.</text>
+<rect x="560" y="330" width="62" height="24" rx="12" fill="#fff" stroke="#aebbc4" stroke-width="1.4"/>
+<text x="591" y="348" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#3f4c56" text-anchor="middle">示意</text>
+<text x="20" y="33" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="700" fill="#15232c" text-anchor="start">What split one seaweed into three lineages?</text>
+<text x="20" y="57" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#3f4c56" text-anchor="start">台灣隆起與黑潮如何讓一種海藻分化出不同譜系？</text>
 </svg>
