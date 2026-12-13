@@ -1,0 +1,97 @@
+# Once a week, looks at Allen's public ORCID record for papers the website does not
+# list yet. If it finds any, it writes them into src/publications.html on the branch
+# auto/orcid-new-papers and opens a pull request. Nothing goes live until Allen merges
+# that pull request. Closing it without merging means "don't add these"; those papers
+# are then skipped in later weeks.
+#
+# Scheduled workflows only run from the repository's default branch, so a copy of this
+# file also lives on that branch. Both copies always check out and change main.
+name: Weekly ORCID paper check
+
+on:
+  schedule:
+    - cron: "0 1 * * 1"   # Mondays 01:00 UTC = 09:00 Taiwan time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: orcid-papers
+  cancel-in-progress: false
+
+jobs:
+  orcid:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: auto/orcid-new-papers
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect papers Allen turned down before
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pulls?state=closed&head=${GITHUB_REPOSITORY_OWNER}:${BRANCH}&per_page=100" > /tmp/closed.json
+          python3 - <<'PY'
+          import json, re
+          ignore = []
+          for pr in json.load(open("/tmp/closed.json")):
+              if pr.get("merged_at"):
+                  continue
+              body = pr.get("body") or ""
+              for m in re.findall(r"orcid-dois:([^>]*)-->", body):
+                  ignore += m.split()
+              ignore += [t.strip() for t in re.findall(r"orcid-title:([^>]*)-->", body)]
+          open("/tmp/ignore.txt", "w").write("\n".join(ignore) + "\n")
+          print(len(ignore), "turned-down items")
+          PY
+      - name: Compare ORCID with the publication list
+        id: check
+        run: python3 tools/orcid_check.py --summary /tmp/summary.md --ignore /tmp/ignore.txt
+      - name: Open or update the pull request
+        if: steps.check.outputs.changes == 'yes'
+        run: |
+          python3 tools/build.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add -A
+          git commit -m "從 ORCID 加入新論文（待核准）"
+          git push --force origin "$BRANCH"
+          {
+            echo "@${GITHUB_REPOSITORY_OWNER} 每週 ORCID 檢查找到網站還沒列出的論文，已依網站格式寫好，**還沒有上線**。"
+            echo
+            echo "- 內容沒問題：按下方綠色的 **Merge pull request**，再按 **Confirm merge**，幾分鐘後就會出現在網站上。"
+            echo "- 不想加：按 **Close pull request**，以後不會再提這幾篇。"
+            echo "- 想修改：在這裡留言，或告訴 Claude。"
+            echo
+            cat /tmp/summary.md
+          } > /tmp/body.md
+          num=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh pr edit "$num" --body-file /tmp/body.md
+          elif ! gh pr create --base main --head "$BRANCH" --title "ORCID 新論文：請核准後再上線" --body-file /tmp/body.md; then
+            # Actions may not be allowed to open pull requests in this repository yet.
+            {
+              echo "@${GITHUB_REPOSITORY_OWNER} ORCID 檢查找到新論文，但 GitHub 不允許自動開 pull request。"
+              echo "請到 Settings → Actions → General → Workflow permissions，勾選 **Allow GitHub Actions to create and approve pull requests** 後按 Save。"
+              echo "也可以直接開這個連結建立 pull request： https://github.com/${GITHUB_REPOSITORY}/compare/main...${BRANCH}?expand=1"
+              echo
+              cat /tmp/summary.md
+            } > /tmp/issue.md
+            gh issue create --title "ORCID 新論文待核准" --body-file /tmp/issue.md
+          fi
+      - name: Close an outdated pull request
+        if: steps.check.outputs.changes == 'no'
+        run: |
+          num=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh pr close "$num" --comment "網站的著作清單已經包含這些論文，這個 pull request 不再需要。" --delete-branch
+          fi

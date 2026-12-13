@@ -48,10 +48,38 @@ and `sitemap.xml`. Change `BASE_URL` there if the site moves to another address.
   titles only because the PDFs could not be read; ask Allen to check them.
 - New papers on the Research page: link "Key papers" to the same URLs as `publications.html`.
 
+## Automatic updates (GitHub Actions, added 2026-12-13)
+
+- **Build and publish** (`.github/workflows/build.yml`): every push to `main` runs
+  `tools/build.py`, commits the generated root pages back to `main` if they changed
+  ("自動建置網頁"), and pushes `main` to `gh-pages`. So after editing `src/` you only need to
+  push `main`; running the build locally first is still fine and keeps diffs readable.
+  Pull from `main` before working, because the bot may have added a commit.
+- **Home "Latest papers"** comes from `src/publications.html`: the first 5 `<li>` that carry
+  `data-home="Tag"`, in list order. Optional `data-home-title` / `data-home-journal` give a
+  shorter title or journal name (HTML-escaped). The markers are stripped from the
+  published Publications page. Do not hand-edit the list in `src/index.html` (`<!--LATEST-->`).
+- **Weekly ORCID check** (`.github/workflows/orcid-papers.yml`, Mondays 09:00 Taiwan):
+  `tools/orcid_check.py` compares Allen's public ORCID record (0000-0002-4936-0459) with the
+  publication list, drafts missing papers from Crossref (tag `data-home="New paper"`), fills
+  in volume/pages for "(In Press)" entries once published, and opens a pull request from
+  `auto/orcid-new-papers`. Allen must merge it; nothing is published automatically. A PR he
+  closes without merging marks those DOIs as turned down (read from the PR body), and
+  `tools/orcid-ignore.txt` can list more DOIs or titles to skip. The draft has no `*` for the
+  corresponding author: check it.
+- **Monthly link check** (`.github/workflows/check-links.yml`, 1st of the month):
+  `tools/check_links.py` opens every outside link in `src/*.html`; 404/410/no-such-host
+  (twice) count as broken and go into an issue labelled `broken-links` that mentions Allen.
+  403/429/timeouts are listed as "could not check" only.
+- Scheduled workflows run only from the default branch, which is still `old-site-photos`, so
+  copies of `orcid-papers.yml` and `check-links.yml` are also committed there. Keep both
+  copies the same, or ask Allen to make `main` the default branch (Settings > General).
+
 ## Common edits
 
-- **Add a paper:** in `src/publications.html`, add an `<li>` at the top of the right year's
-  `<ul class="pubs">` (add a new `<h2 class="year">` block for a new year, above the older years).
+- **Add a paper:** usually the weekly ORCID pull request does this. By hand: in
+  `src/publications.html`, add an `<li>` at the top of the right year's `<ul class="pubs">`
+  (add `data-home="Tag"` to show it on the Home page) (add a new `<h2 class="year">` block for a new year, above the older years).
   Follow the existing format: authors (corresponding author with `*`), year, linked title,
   journal volume: pages. Mark popular-science pieces with (科普文章) as the old site did.
 - **Lab members:** `src/about.html`, list `Current Lab Members`.
@@ -84,7 +112,10 @@ this session could not change repository settings). Work on `main`, then publish
 
     python3 tools/build.py
     git add -A && git commit -m "..."
-    git push origin main main:gh-pages
+    git push origin main
+
+The build workflow then copies `main` to `gh-pages`. If it ever fails, `git push origin main:gh-pages`
+still publishes by hand.
 
 If Allen later switches Pages to serve `main` in Settings > Pages, the `main:gh-pages` push is no
 longer needed. Live site: https://shaolunliu.github.io/algae-lab/

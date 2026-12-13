@@ -1,0 +1,1 @@
+# DOIs or paper titles the weekly ORCID check should never propose, one per line.
