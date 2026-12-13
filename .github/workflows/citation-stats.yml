@@ -1,0 +1,62 @@
+# Once a week, updates the total citations and h-index shown at the top of the
+# Publications page, from OpenAlex (Google Scholar has no public API). Only the two
+# numbers change (src/citation-stats.json); the publication list is never touched.
+#
+# Scheduled workflows only run from the repository's default branch, so a copy of this
+# file also lives on that branch. Run by hand with another branch to update a preview.
+name: Weekly citation numbers
+
+on:
+  schedule:
+    - cron: "30 1 * * 1"   # Mondays 01:30 UTC = 09:30 Taiwan time
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: Branch to update (main = live site)
+        default: main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-site
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    env:
+      BRANCH: ${{ inputs.branch || 'main' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.BRANCH }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch numbers from OpenAlex
+        id: fetch
+        run: |
+          if [ ! -f tools/citation_stats.py ]; then
+            echo "Citation numbers are not set up on $BRANCH yet."
+            echo "skip=yes" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          python3 tools/citation_stats.py
+      - name: Rebuild and publish if they changed
+        if: steps.fetch.outputs.skip != 'yes'
+        run: |
+          python3 tools/build.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git commit -m "更新著作頁的引用數與 h-index（OpenAlex）"
+          git push origin "HEAD:$BRANCH"
+          if [ "$BRANCH" = "main" ]; then
+            git push origin HEAD:gh-pages
+          fi

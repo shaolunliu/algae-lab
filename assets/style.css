@@ -310,3 +310,10 @@ ol.steps li { margin: .35rem 0; }
 .hl-fig img { width: 100%; height: auto; border: 1px solid #d6e2ea; border-radius: 8px; background: #f6f8fa; }
 .hl-fig figcaption { font-weight: 400; font-size: .9rem; }
 .photo-credit { grid-column: 1 / -1; margin: 0; font-size: .85rem; color: var(--muted); }
+
+/* ---------- Citation numbers on the Publications page ---------- */
+.cite-stats { border: 2px solid var(--accent); border-radius: var(--radius); background: var(--accent-soft); padding: 1rem 1.25rem; margin: 1.5rem 0 2rem; }
+.cite-stats ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem 2.5rem; }
+.cite-stats li { line-height: 1.35; color: var(--accent-dark); font-weight: 600; border-left: 3px solid var(--warm); padding-left: .8rem; }
+.cite-stats strong { display: block; font-size: 2rem; line-height: 1.15; }
+.cite-stats p { margin: .9rem 0 0; color: var(--text); }

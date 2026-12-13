@@ -175,6 +175,32 @@ def latest_papers() -> str:
             break
     return "\n".join(rows)
 
+SCHOLAR_URL = "https://scholar.google.com/citations?user=tdEoWGMAAAAJ&amp;hl=en"
+
+
+def citation_box() -> str:
+    """Total citations and h-index for the top of the Publications page, from
+    src/citation-stats.json (updated weekly from OpenAlex by tools/citation_stats.py)."""
+    f = ROOT / "src" / "citation-stats.json"
+    if not f.exists():
+        return ""
+    st = json.loads(f.read_text(encoding="utf-8"))
+    d = date.fromisoformat(st["updated"])
+    when = f"{d.strftime('%B')} {d.day}, {d.year}"
+    oa = f'https://openalex.org/authors/{st["openalex_id"]}'
+    return (
+        '<section class="cite-stats" aria-label="Citations and h-index">\n'
+        '  <ul>\n'
+        f'    <li><strong>{st["citations"]:,}</strong> citations <span lang="zh-Hant">總引用數</span></li>\n'
+        f'    <li><strong>{st["h_index"]}</strong> h-index</li>\n'
+        '  </ul>\n'
+        f'  <p>Counted by <a href="{oa}">OpenAlex</a>, an open index of scholarly papers, and updated every week '
+        f'(last change {when}). Google Scholar also counts theses, reports and other sources, so its numbers are '
+        f'usually higher. <a href="{SCHOLAR_URL}">See the Google Scholar profile</a>.</p>\n'
+        '</section>\n'
+    )
+
+
 def enhance_publications(body: str) -> str:
     # Bold the PI's name in author lists so it stands out when scanning.
     body = re.sub(r"(?<![A-Za-z])Liu SL(\*?)", r"<strong>Liu SL\1</strong>", body)
@@ -188,7 +214,10 @@ def enhance_publications(body: str) -> str:
         label = y if re.search(r"\d", y) else "Books"
         links.append(f'<li><a href="#{anchor}">{html.escape(label)}</a></li>')
     menu = '<nav class="jump" aria-label="Jump to year"><p>Jump to year:</p><ul>' + "".join(links) + "</ul></nav>"
-    return body.replace("<!--JUMP-->", menu)
+    body = body.replace("<!--JUMP-->", menu)
+    # Citation numbers go right after the opening paragraph; the list itself is not touched.
+    lead_end = body.find("</p>") + len("</p>")
+    return body[:lead_end] + "\n\n" + citation_box() + body[lead_end:]
 
 
 def site_stats() -> dict:
