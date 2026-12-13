@@ -15,12 +15,14 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import argparse
 import html
+import json
 import os
 import re
 import socket
 import ssl
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -70,8 +72,34 @@ def probe(url):
         return "unknown", type(e).__name__
 
 
+DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"'<>?#&]+")
+
+
+def doi_exists(url):
+    """Publishers often refuse automated visits. When the address holds a DOI, ask the DOI
+    registry whether that DOI exists: True / False, or None when it can't tell."""
+    m = DOI_RE.search(urllib.parse.unquote(url))
+    if not m:
+        return None
+    doi = m.group(0).rstrip(".,;)")
+    api = "https://doi.org/api/handles/" + urllib.parse.quote(doi, safe="/")
+    try:
+        with urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=30) as r:
+            return json.load(r).get("responseCode") == 1
+    except urllib.error.HTTPError as e:
+        return False if e.code == 404 else None
+    except Exception:
+        return None
+
+
 def check(url):
     state, detail = probe(url)
+    if state == "unknown":
+        found = doi_exists(url)
+        if found is True:
+            return url, "ok", "DOI 有效（出版社擋自動檢查）"
+        if found is False:
+            return url, "broken", "DOI 不存在"
     if state == "broken":  # confirm once more before reporting
         time.sleep(10)
         state, detail = probe(url)
@@ -100,9 +128,16 @@ def main():
         for url, _, detail in broken:
             out.append(f"- {where(url)}  \n  {url} （{detail}）")
     if unknown:
-        out.append("\n<details><summary>無法確認的連結（多半是期刊網站擋自動檢查，通常不用處理）</summary>\n")
+        hosts = {}
         for url, _, detail in unknown:
-            out.append(f"- {url} （{detail}）")
+            hosts.setdefault(urllib.parse.urlsplit(url).hostname or url, []).append((url, detail))
+        out.append("\n<details><summary>無法確認的連結（網站拒絕自動檢查，不代表失效）</summary>\n")
+        for host, items in sorted(hosts.items(), key=lambda kv: -len(kv[1])):
+            out.append(f"- **{host}**：{len(items)} 個（{items[0][1]}）")
+            for url, detail in items[:3]:
+                out.append(f"  - {url}")
+            if len(items) > 3:
+                out.append(f"  - 另外 {len(items) - 3} 個")
         out.append("\n</details>")
     Path(args.report).write_text("\n".join(out) + "\n", encoding="utf-8")
     flag = f"broken={len(broken)}"
