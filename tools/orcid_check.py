@@ -159,7 +159,7 @@ def format_entry(w, cr):
     notes.append("通訊作者的星號 * 要確認")
     link = f'<a href="https://doi.org/{w["doi"]}">{title}</a>' if w["doi"] else title
     end = "" if tail.endswith(")") else "."
-    li = f'<li data-home="New paper">{author_text}. {year}. {link}. <i>{journal}</i>{tail}{end}</li>'
+    li = f'<li>{author_text}. {year}. {link}. <i>{journal}</i>{tail}{end}</li>'
     return li, year, notes
 
 
@@ -245,7 +245,6 @@ def main():
         if cr and listed_already(cr, t, entries):
             continue
         li, year, notes = format_entry(w, cr)
-        li = li.replace('<li data-home="New paper">', "<li>")
         if not re.match(r"\d{4}$", str(year)):
             skipped.append(w)
             continue
