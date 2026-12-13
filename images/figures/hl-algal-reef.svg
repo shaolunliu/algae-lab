@@ -2,48 +2,48 @@
 <title id="t">Why do only a few algae build the Taoyuan reef?</title><desc id="d">Schematic. Many species of crustose coralline algae occur around Taiwan. Heavy sediment filters them. On the Taoyuan Algal Reef, two species, Harveylithon sp. (circle) and Sporolithon sp. (square), make up most of the cover, and both best tolerate long burial in a sand-burial experiment. Species absent from Taoyuan are widespread elsewhere.</desc>
 <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef8fb"/><stop offset="1" stop-color="#d7edf4"/></linearGradient><linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9dd3bb"/><stop offset="1" stop-color="#7fb6d6"/></linearGradient><linearGradient id="heat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9cc9e6"/><stop offset="1" stop-color="#f2b36b"/></linearGradient><linearGradient id="sed" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e3d3ad"/><stop offset="1" stop-color="#d7b8cf"/></linearGradient><linearGradient id="kuro" gradientUnits="userSpaceOnUse" x1="200" y1="340" x2="600" y2="90"><stop offset="0" stop-color="#9dd3bb"/><stop offset="1" stop-color="#5fa3cf"/></linearGradient><linearGradient id="ccc" gradientUnits="userSpaceOnUse" x1="150" y1="80" x2="230" y2="250"><stop offset="0" stop-color="#7fb6d6"/><stop offset="1" stop-color="#5dbb8f"/></linearGradient></defs>
 <rect width="640" height="360" fill="url(#sea)"/>
-<rect x="0" y="300" width="640" height="26" fill="#e8dcc2"/>
-<circle cx="6" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="43" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="80" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="117" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="154" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="191" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="228" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="265" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="302" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="339" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="376" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="413" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="450" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="487" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="524" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="561" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="598" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="635" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="32" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="69" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="106" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="143" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="180" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="217" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="254" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="291" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="328" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="365" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="402" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="439" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="476" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="513" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="550" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="587" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="624" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="21" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="58" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="95" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="132" cy="308" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<circle cx="169" cy="315" r="1.8" fill="#8a7650" fill-opacity=".55"/>
-<rect x="20" y="74" width="196" height="220" rx="20" fill="#fff" fill-opacity=".96" stroke="#15232c" stroke-width="1.6"/>
+<rect x="0" y="282" width="640" height="44" fill="#e8dcc2"/>
+<circle cx="6" cy="292" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="43" cy="299" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="80" cy="306" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="117" cy="313" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="154" cy="292" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="191" cy="299" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="228" cy="306" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="265" cy="313" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="302" cy="292" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="339" cy="299" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="376" cy="306" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="413" cy="313" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="450" cy="292" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="487" cy="299" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="524" cy="306" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="561" cy="313" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="598" cy="292" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="635" cy="299" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="32" cy="306" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="69" cy="313" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="106" cy="292" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="143" cy="299" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="180" cy="306" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="217" cy="313" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="254" cy="292" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="291" cy="299" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="328" cy="306" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="365" cy="313" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="402" cy="292" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="439" cy="299" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="476" cy="306" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="513" cy="313" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="550" cy="292" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="587" cy="299" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="624" cy="306" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="21" cy="313" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="58" cy="292" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="95" cy="299" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="132" cy="306" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<circle cx="169" cy="313" r="1.8" fill="#8a7650" fill-opacity=".55"/>
+<rect x="20" y="74" width="196" height="228" rx="20" fill="#fff" fill-opacity=".96" stroke="#15232c" stroke-width="1.6"/>
 <text x="118.0" y="98" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle">Around Taiwan</text>
 <text x="118.0" y="119" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">many species</text>
 <path d="M44 186 Q48.16 159.0 59.6 162.0 Q67.4 151.5 76.24000000000001 160.5 Q90.80000000000001 157.5 96 186z" fill="#e7b9d3" stroke="#7d3a62" stroke-width="1.6" stroke-linejoin="round"/>
@@ -96,7 +96,7 @@
 <text x="320.0" y="197.0" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">long burial</text>
 <path d="M226 226.0 H376 V214.0 L420 246 L376 278.0 V266.0 H226z" fill="url(#sed)" fill-opacity=".9"/>
 <text x="301.0" y="253" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#15232c" text-anchor="middle">filters</text>
-<rect x="424" y="74" width="196" height="220" rx="20" fill="#fff" fill-opacity=".96" stroke="#15232c" stroke-width="1.6"/>
+<rect x="424" y="74" width="196" height="228" rx="20" fill="#fff" fill-opacity=".96" stroke="#15232c" stroke-width="1.6"/>
 <text x="522.0" y="98" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle">Taoyuan Algal Reef</text>
 <text x="522.0" y="119" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">two species dominate</text>
 <path d="M440 176 Q446.4 134.6 464.0 139.2 Q476.0 123.1 489.6 136.9 Q512.0 132.3 520 176z" fill="#e7b9d3" stroke="#7d3a62" stroke-width="1.6" stroke-linejoin="round"/>

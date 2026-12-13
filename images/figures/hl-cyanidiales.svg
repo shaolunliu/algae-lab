@@ -20,8 +20,8 @@
 <path d="M296.8 141.2 A5.4 5.4 0 1 0 307.2 141.2 Q302 144.6 296.8 141.2z" fill="#5aa9d6"/>
 <circle cx="319" cy="148" r="7.5" fill="#fff" stroke="#1f5f86" stroke-width="1.6"/>
 <path d="M313.8 147.2 A5.4 5.4 0 1 0 324.2 147.2 Q319 150.6 313.8 147.2z" fill="#5aa9d6"/>
-<text x="342" y="152" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">C clade</text>
-<text x="342" y="152" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="start"></text>
+<text x="342" y="146" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">C clade</text>
+<text x="342" y="164" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#3f4c56" text-anchor="start">several genera</text>
 <circle cx="438" cy="142" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
 <path d="M432.8 141.2 A5.4 5.4 0 1 0 443.2 141.2 Q438 144.6 432.8 141.2z" fill="#7cc49e"/>
 <circle cx="455" cy="148" r="7.5" fill="#fff" stroke="#1d6b47" stroke-width="1.6"/>
