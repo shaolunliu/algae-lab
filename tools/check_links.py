@@ -85,6 +85,9 @@ def main():
     links = collect()
     with ThreadPoolExecutor(max_workers=8) as ex:
         results = list(ex.map(check, links))
+    for url, state, detail in results:
+        if state != "ok":
+            print(f"{state}\t{detail}\t{url}")
     broken = [r for r in results if r[1] == "broken"]
     unknown = [r for r in results if r[1] == "unknown"]
 
