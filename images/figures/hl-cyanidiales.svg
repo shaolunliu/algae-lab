@@ -42,8 +42,8 @@
 <path d="M63.0 281.1 A6.1 6.1 0 1 0 75.0 281.1 Q69 285.0 63.0 281.1z" fill="#e7a2c6"/>
 <circle cx="88" cy="274" r="8.5" fill="#fff" stroke="#8a3a68" stroke-width="1.6"/>
 <path d="M82.0 273.1 A6.1 6.1 0 1 0 94.0 273.1 Q88 277.0 82.0 273.1z" fill="#e7a2c6"/>
-<text x="118" y="258" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="start"><tspan font-style="italic">Cyanidiofrigus</tspan>, new genus, 2024</text>
-<text x="118" y="281" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="start">a highly divergent lineage</text>
+<text x="118" y="258" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="start"><tspan font-style="italic">Cyanidiofrigus</tspan>, 2024</text>
+<text x="118" y="281" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="start">a new, highly divergent genus</text>
 <text x="118" y="302" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="start">that tolerates less heat</text>
 <text x="20" y="348" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#3f4c56" text-anchor="start">Phycologia 2024. Not to scale.</text>
 <rect x="560" y="330" width="62" height="24" rx="12" fill="#fff" stroke="#aebbc4" stroke-width="1.4"/>

@@ -7,17 +7,17 @@
 <text x="276" y="312" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#3f4c56" text-anchor="middle">Taiwan</text>
 <path d="M168 130 C168 158, 184 176, 200 190 C206 196, 210 202, 214 206" fill="none" stroke="url(#ccc)" stroke-width="18" stroke-dasharray="20 9" opacity=".85"/>
 <path d="M206 215 L228 218 L222 197z" fill="#5dbb8f"/>
-<text x="60" y="240" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle">China Coastal</text>
-<text x="60" y="261" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle">Current</text>
+<text x="74" y="240" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">China Coastal</text>
+<text x="74" y="261" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Current</text>
 <path d="M196 252 c8 -5 18 3 28 -2 c7 -3 11 2 15 -2" fill="none" stroke="#2f8f4e" stroke-width="5" stroke-linecap="round" transform="rotate(8 196 252)"/>
 <path d="M196 252 c8 -5 18 3 28 -2 c7 -3 11 2 15 -2" fill="none" stroke="#a7dcb4" stroke-width="2" stroke-linecap="round" transform="rotate(8 196 252)"/>
 <path d="M206 272 c8 -5 18 3 28 -2 c7 -3 11 2 15 -2" fill="none" stroke="#2f8f4e" stroke-width="5" stroke-linecap="round" transform="rotate(-6 206 272)"/>
 <path d="M206 272 c8 -5 18 3 28 -2 c7 -3 11 2 15 -2" fill="none" stroke="#a7dcb4" stroke-width="2" stroke-linecap="round" transform="rotate(-6 206 272)"/>
 <path d="M210 292 c8 -5 18 3 28 -2 c7 -3 11 2 15 -2" fill="none" stroke="#2f8f4e" stroke-width="5" stroke-linecap="round" transform="rotate(12 210 292)"/>
 <path d="M210 292 c8 -5 18 3 28 -2 c7 -3 11 2 15 -2" fill="none" stroke="#a7dcb4" stroke-width="2" stroke-linecap="round" transform="rotate(12 210 292)"/>
-<rect x="14" y="74" width="220" height="50" rx="25" fill="#c6e3f4" stroke="#fff" stroke-width="2"/>
-<text x="124" y="94" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="middle">Likely source</text>
-<text x="124" y="114" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="middle">northern China (haplotypes)</text>
+<rect x="14" y="74" width="252" height="50" rx="25" fill="#c6e3f4" stroke="#fff" stroke-width="2"/>
+<text x="140" y="94" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="middle">Likely source</text>
+<text x="140" y="114" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="middle">northern China (haplotypes)</text>
 <circle cx="246" cy="170" r="7.5" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
 <polygon points="240.0,218.5 242.9,226.0 250.9,226.4 244.8,231.5 246.8,239.3 240.0,235.0 233.2,239.3 235.2,231.5 229.1,226.4 237.1,226.0" fill="#E69F00" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
 <rect x="318" y="74" width="302" height="50" rx="25" fill="#c6e3f4" stroke="#fff" stroke-width="2"/>

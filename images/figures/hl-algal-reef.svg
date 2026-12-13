@@ -97,8 +97,8 @@
 <path d="M226 226.0 H376 V214.0 L420 246 L376 278.0 V266.0 H226z" fill="url(#sed)" fill-opacity=".9"/>
 <text x="301.0" y="253" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#15232c" text-anchor="middle">filters</text>
 <rect x="424" y="74" width="196" height="228" rx="20" fill="#fff" fill-opacity=".96" stroke="#15232c" stroke-width="1.6"/>
-<text x="522.0" y="98" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle">Taoyuan Algal Reef</text>
 <text x="522.0" y="119" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">two species dominate</text>
+<text x="522" y="98" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="middle">Taoyuan Algal Reef</text>
 <path d="M440 176 Q446.4 134.6 464.0 139.2 Q476.0 123.1 489.6 136.9 Q512.0 132.3 520 176z" fill="#e7b9d3" stroke="#7d3a62" stroke-width="1.6" stroke-linejoin="round"/>
 <circle cx="462.4" cy="147.5" r="4.1" fill="#7d3a62" fill-opacity=".35"/>
 <circle cx="480.0" cy="142.0" r="4.1" fill="#7d3a62" fill-opacity=".35"/>
