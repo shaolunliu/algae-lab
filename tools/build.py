@@ -186,7 +186,7 @@ def citation_box() -> str:
         return ""
     st = json.loads(f.read_text(encoding="utf-8"))
     d = date.fromisoformat(st["updated"])
-    when = f"{d.strftime('%B')} {d.day}, {d.year}"
+    when = f"{d.strftime('%b')} {d.day}, {d.year}"
     oa = f'https://openalex.org/authors/{st["openalex_id"]}'
     return (
         '<section class="cite-stats" aria-label="Citations and h-index">\n'
@@ -194,9 +194,7 @@ def citation_box() -> str:
         f'    <li><strong>{st["citations"]:,}</strong> citations <span lang="zh-Hant">總引用數</span></li>\n'
         f'    <li><strong>{st["h_index"]}</strong> h-index</li>\n'
         '  </ul>\n'
-        f'  <p>Counted by <a href="{oa}">OpenAlex</a>, an open index of scholarly papers, and checked every week. '
-        f'Last updated {when}. Google Scholar also counts theses, reports and other sources, so its numbers are '
-        f'usually higher. <a href="{SCHOLAR_URL}">See the Google Scholar profile</a>.</p>\n'
+        f'  <p>Source: <a href="{oa}">OpenAlex</a>, updated {when} · <a href="{SCHOLAR_URL}">Google Scholar profile</a></p>\n'
         '</section>\n'
     )
 

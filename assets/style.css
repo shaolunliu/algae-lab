@@ -316,4 +316,4 @@ ol.steps li { margin: .35rem 0; }
 .cite-stats ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem 2.5rem; }
 .cite-stats li { line-height: 1.35; color: var(--accent-dark); font-weight: 600; border-left: 3px solid var(--warm); padding-left: .8rem; }
 .cite-stats strong { display: block; font-size: 2rem; line-height: 1.15; }
-.cite-stats p { margin: .9rem 0 0; color: var(--text); }
+.cite-stats p { margin: .75rem 0 0; color: var(--text); }
