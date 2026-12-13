@@ -72,8 +72,12 @@ def site_entries(text):
         link = re.search(r"<a [^>]*>(.*?)</a>", item, flags=re.S)
         tm = re.search(r"\b(?:19|20)\d\d[a-z]?[.。]\s*(.*?)(?:\s*<i>|。|$)", item, flags=re.S)
         title = link.group(1) if link else (tm.group(1) if tm else item)
+        first = re.match(r"\s*([A-Za-z][A-Za-z' -]*?)\s+[A-Z]{1,4}\*?[,.]", re.sub(r"<[^>]+>", "", item))
+        year = re.search(r"\b((?:19|20)\d\d)[a-z]?[.。]", item)
         out.append({"start": m.start(), "end": m.end(), "html": m.group(0), "dois": dois,
-                    "title": norm_title(title), "in_press": bool(re.search(r"in press", item, re.I))})
+                    "title": norm_title(title), "in_press": bool(re.search(r"in press", item, re.I)),
+                    "first": norm_title(first.group(1)) if first else "", "year": year.group(1) if year else "",
+                    "text": re.sub(r"<[^>]+>", "", item)})
     return out
 
 
@@ -158,6 +162,31 @@ def format_entry(w, cr):
     return li, year, notes
 
 
+def listed_already(cr, title, entries):
+    """Same paper listed under an older or shortened title: same year and first author,
+    plus the same first page or a similar title."""
+    authors = cr.get("author") or []
+    first = norm_title(authors[0].get("family", "")) if authors else ""
+    years = set()
+    for k in ("published-print", "published-online", "issued"):
+        parts = (cr.get(k) or {}).get("date-parts") or [[None]]
+        if parts[0] and parts[0][0]:
+            years.add(str(parts[0][0]))
+    page = re.split(r"[-\u2013]", cr.get("page") or cr.get("article-number") or "")[0].strip()
+    for e in entries:
+        if not first or e["first"] != first or e["year"] not in years:
+            continue
+        if page and re.search(r"(?<![0-9A-Za-z])" + re.escape(page) + r"(?![0-9])", e["text"]):
+            return True
+        a, b = title, e["title"]
+        if a and b and (a in b or b in a):
+            return True
+        wa, wb = set(a.split()), set(b.split())
+        if len(wa & wb) / max(1, len(wa | wb)) >= 0.3:
+            return True
+    return False
+
+
 def insert_entry(text, li, year):
     head = f'<h2 class="year">{year}</h2>\n<ul class="pubs">\n'
     if head in text:
@@ -219,7 +248,11 @@ def main():
                 text = text.replace(old, new, 1)
                 updated.append((w, notes))
             continue
-        cr = crossref(w["doi"]) if w["doi"] else None
+        if not w["doi"]:
+            continue  # no DOI: usually a meeting abstract or unpublished work
+        cr = crossref(w["doi"])
+        if cr and listed_already(cr, t, entries):
+            continue
         li, year, notes = format_entry(w, cr)
         if not re.match(r"\d{4}$", str(year)):
             skipped.append(w)
