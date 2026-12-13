@@ -123,3 +123,5 @@ still publishes by hand.
 
 If Allen later switches Pages to serve `main` in Settings > Pages, the `main:gh-pages` push is no
 longer needed. Live site: https://shaolunliu.github.io/algae-lab/
+
+- Scientific names in paper titles are italicized at build time (`GENERA` in `tools/build.py`). When a new paper names a genus not in that list, add it there.
