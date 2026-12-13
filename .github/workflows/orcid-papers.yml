@@ -86,7 +86,13 @@ jobs:
               echo
               cat /tmp/summary.md
             } > /tmp/issue.md
-            gh issue create --title "ORCID 新論文待核准" --body-file /tmp/issue.md
+            gh label create orcid-papers --color 0E8A16 --description "每週 ORCID 檢查" --force >/dev/null 2>&1 || true
+            inum=$(gh issue list --label orcid-papers --state open --json number --jq '.[0].number')
+            if [ -n "$inum" ]; then
+              gh issue edit "$inum" --body-file /tmp/issue.md
+            else
+              gh issue create --title "ORCID 新論文待核准" --label orcid-papers --body-file /tmp/issue.md
+            fi
           fi
       - name: Close an outdated pull request
         if: steps.check.outputs.changes == 'no'
@@ -94,4 +100,9 @@ jobs:
           num=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
           if [ -n "$num" ]; then
             gh pr close "$num" --comment "網站的著作清單已經包含這些論文，這個 pull request 不再需要。" --delete-branch
+          elif git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            git push origin --delete "$BRANCH"
           fi
+          for inum in $(gh issue list --label orcid-papers --state open --json number --jq '.[].number'); do
+            gh issue close "$inum" --comment "再檢查一次，網站的著作清單已經包含 ORCID 上的論文，不需要處理。"
+          done
