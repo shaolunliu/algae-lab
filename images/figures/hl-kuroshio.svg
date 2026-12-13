@@ -11,34 +11,34 @@
 <ellipse cx="448" cy="104" rx="6" ry="3.5" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
 <ellipse cx="470" cy="95" rx="6" ry="3.5" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
 <path d="M492 86 Q520 70 556 74 Q590 76 612 66 L640 62 V104 Q606 108 574 102 Q540 100 512 106 Q490 106 492 86z" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
-<path d="M330 352 C336 318, 340 290, 344 262 C348 228, 352 200, 376 176 C410 148, 470 140, 520 134 C552 130, 576 128, 598 127" fill="none" stroke="url(#kuro)" stroke-width="18" opacity=".85"/>
+<path d="M344 352 C350 318, 354 290, 356 262 C358 228, 362 200, 384 176 C410 148, 470 140, 520 134 C552 130, 576 128, 598 127" fill="none" stroke="url(#kuro)" stroke-width="18" opacity=".85"/>
 <path d="M596 111 L630 127 L596 143z" fill="#5fa3cf" opacity=".9"/>
 <text x="520" y="186" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#15232c" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Kuroshio Current</text>
-<circle cx="268" cy="268" r="6" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
-<circle cx="284" cy="262" r="6" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
-<circle cx="312" cy="226" r="6" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
-<circle cx="318" cy="212" r="6" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
-<rect x="312.7" y="154.7" width="10.6" height="10.6" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
-<rect x="376.7" y="126.7" width="10.6" height="10.6" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
-<rect x="420.7" y="108.7" width="10.6" height="10.6" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
-<rect x="510.7" y="86.7" width="10.6" height="10.6" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
-<rect x="542.7" y="82.7" width="10.6" height="10.6" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
-<path d="M302 306.9 L308.8 318.9 L295.2 318.9z" fill="#009E73" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
-<path d="M288 314.9 L294.8 326.9 L281.2 326.9z" fill="#009E73" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
-<text x="314" y="290" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#3f4c56" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Luzon</text>
+<circle cx="264" cy="244" r="6" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
+<circle cx="292" cy="241" r="6" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
+<circle cx="296" cy="234" r="6" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
+<circle cx="306" cy="254" r="6" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
+<rect x="336.7" y="142.7" width="10.6" height="10.6" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<rect x="376.7" y="140.7" width="10.6" height="10.6" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<rect x="420.7" y="122.7" width="10.6" height="10.6" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<rect x="514.7" y="110.7" width="10.6" height="10.6" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<rect x="546.7" y="106.7" width="10.6" height="10.6" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<path d="M322 292.9 L328.8 304.9 L315.2 304.9z" fill="#009E73" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M318 278.9 L324.8 290.9 L311.2 290.9z" fill="#009E73" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="282" y="308" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#3f4c56" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Luzon</text>
 <text x="340" y="172" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#3f4c56" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Taiwan</text>
 <text x="566" y="94" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#3f4c56" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Japan</text>
-<path d="M236 99 L312 160" stroke="#7d8a94" stroke-width="1.4" stroke-dasharray="4 4"/>
+<path d="M236 99 L336 150" stroke="#7d8a94" stroke-width="1.4" stroke-dasharray="4 4"/>
 <rect x="16" y="74" width="220" height="50" rx="25" fill="#c6e3f4" stroke="#fff" stroke-width="2"/>
 <rect x="33.0" y="92.0" width="14.1" height="14.1" rx="2" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
 <text x="56" y="94" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">Lineage 2</text>
 <text x="56" y="114" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="start">north along the current</text>
-<path d="M236 195 L262 266" stroke="#7d8a94" stroke-width="1.4" stroke-dasharray="4 4"/>
+<path d="M236 195 L258 244" stroke="#7d8a94" stroke-width="1.4" stroke-dasharray="4 4"/>
 <rect x="16" y="170" width="220" height="50" rx="25" fill="#f6c9ad" stroke="#fff" stroke-width="2"/>
 <circle cx="40" cy="195" r="8" fill="#D55E00" stroke="#15232c" stroke-width="1.6"/>
 <text x="56" y="190" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">Lineage 1</text>
 <text x="56" y="210" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="start">N Philippines, S Taiwan</text>
-<path d="M236 291 L282 320" stroke="#7d8a94" stroke-width="1.4" stroke-dasharray="4 4"/>
+<path d="M236 291 L314 298" stroke="#7d8a94" stroke-width="1.4" stroke-dasharray="4 4"/>
 <rect x="16" y="266" width="220" height="50" rx="25" fill="#bfe6d3" stroke="#fff" stroke-width="2"/>
 <path d="M40 282.2 L48.4 297.0 L31.6 297.0z" fill="#009E73" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
 <text x="56" y="286" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">Lineage 3</text>
