@@ -1,37 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
-<title id="t">Where did the green tide on oyster farms start?</title><desc id="d">Schematic map, not to scale. Haplotypes suggest the floating green alga Ulva meridionalis came from northern China with the China Coastal Current. It was recorded at the Taoyuan Algal Reef as early as 2018. In June 2023 it covered about 30 km of the Changhua coast and cut oyster yields by about 30%. It grows fastest in nutrient-rich, less salty, spring-like water.</desc>
+<title id="t">Where did the green tide on oyster farms start?</title><desc id="d">Schematic map, not to scale. Haplotypes suggest the floating green alga Ulva meridionalis came from northern China with the China Coastal Current. It was recorded at the Taoyuan Algal Reef as early as 2018 (circle). In June 2023 it covered about 30 km of the Changhua coast (star) and cut oyster yields by about 30%. It grows fastest in nutrient-rich, less salty, spring-like water.</desc>
 <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef8fb"/><stop offset="1" stop-color="#d7edf4"/></linearGradient><linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9dd3bb"/><stop offset="1" stop-color="#7fb6d6"/></linearGradient><linearGradient id="heat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9cc9e6"/><stop offset="1" stop-color="#f2b36b"/></linearGradient><linearGradient id="sed" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e3d3ad"/><stop offset="1" stop-color="#d7b8cf"/></linearGradient><linearGradient id="kuro" gradientUnits="userSpaceOnUse" x1="200" y1="340" x2="600" y2="90"><stop offset="0" stop-color="#9dd3bb"/><stop offset="1" stop-color="#5fa3cf"/></linearGradient><linearGradient id="ccc" gradientUnits="userSpaceOnUse" x1="150" y1="80" x2="230" y2="250"><stop offset="0" stop-color="#7fb6d6"/><stop offset="1" stop-color="#5dbb8f"/></linearGradient></defs>
 <rect width="640" height="360" fill="url(#sea)"/>
-<path d="M0 64 H150 Q140 104 124 134 Q106 172 92 206 Q78 250 60 290 Q46 316 36 326 H0z" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
-<path d="M238 252 Q228 206 244 170 Q258 144 270 158 Q284 196 272 246 Q262 280 252 276 Q242 270 238 252z" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
-<text x="20" y="92" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#3f4c56" text-anchor="start">China</text>
-<text x="284" y="270" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#3f4c56" text-anchor="start">Taiwan</text>
-<path d="M168 76 C162 116, 176 146, 200 170 C214 184, 222 198, 226 214" fill="none" stroke="url(#ccc)" stroke-width="18" stroke-dasharray="20 9" opacity=".85"/>
-<path d="M212 212 L230 240 L242 206z" fill="#5dbb8f"/>
-<text x="98" y="250" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle">China Coastal</text>
-<text x="98" y="271" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle">Current</text>
-<path d="M186 214 c10 -6 22 4 34 -2 c8 -4 14 2 18 -2" fill="none" stroke="#2f8f4e" stroke-width="5" stroke-linecap="round" transform="rotate(10 186 214)"/>
-<path d="M186 214 c10 -6 22 4 34 -2 c8 -4 14 2 18 -2" fill="none" stroke="#a7dcb4" stroke-width="2" stroke-linecap="round" transform="rotate(10 186 214)"/>
-<path d="M198 236 c10 -6 22 4 34 -2 c8 -4 14 2 18 -2" fill="none" stroke="#2f8f4e" stroke-width="5" stroke-linecap="round" transform="rotate(-8 198 236)"/>
-<path d="M198 236 c10 -6 22 4 34 -2 c8 -4 14 2 18 -2" fill="none" stroke="#a7dcb4" stroke-width="2" stroke-linecap="round" transform="rotate(-8 198 236)"/>
-<path d="M176 196 c10 -6 22 4 34 -2 c8 -4 14 2 18 -2" fill="none" stroke="#2f8f4e" stroke-width="5" stroke-linecap="round" transform="rotate(16 176 196)"/>
-<path d="M176 196 c10 -6 22 4 34 -2 c8 -4 14 2 18 -2" fill="none" stroke="#a7dcb4" stroke-width="2" stroke-linecap="round" transform="rotate(16 176 196)"/>
-<rect x="160" y="74" width="196" height="50" rx="25.0" fill="#c6e3f4" stroke="#ffffff" stroke-width="2"/>
-<text x="258.0" y="96.0" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="middle">Source: northern China</text>
-<text x="258.0" y="115.0" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">inferred from haplotypes</text>
-<circle cx="262" cy="166" r="7.5" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
-<polygon points="240.0,202.5 242.9,210.0 250.9,210.4 244.8,215.5 246.8,223.3 240.0,219.0 233.2,223.3 235.2,215.5 229.1,210.4 237.1,210.0" fill="#E69F00" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
-<rect x="318" y="140" width="302" height="50" rx="25" fill="#c6e3f4" stroke="#fff" stroke-width="2"/>
-<circle cx="342" cy="165" r="8" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
-<text x="358" y="160" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">2018: first seen</text>
-<text x="358" y="180" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="start">at the Taoyuan Algal Reef</text>
-<rect x="318" y="200" width="302" height="50" rx="25" fill="#fbe1b6" stroke="#fff" stroke-width="2"/>
-<polygon points="342.0,213.5 344.9,221.0 352.9,221.4 346.8,226.5 348.8,234.3 342.0,230.0 335.2,234.3 337.2,226.5 331.1,221.4 339.1,221.0" fill="#E69F00" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
-<text x="358" y="220" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">June 2023: bloom on ~30 km</text>
-<text x="358" y="240" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="start">of Changhua coast, oysters ~30% down</text>
-<rect x="318" y="260" width="302" height="60" rx="20" fill="#fff" fill-opacity=".96" stroke="#15232c" stroke-width="1.6"/>
-<text x="469" y="284" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">Grows fastest in nutrient-rich,</text>
-<text x="469" y="306" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">less salty, spring-like water</text>
+<path d="M0 64 H150 Q144 104 132 134 Q116 176 104 210 Q90 252 72 290 Q60 314 50 326 H0z" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
+<path d="M262 268 Q248 222 256 182 Q266 148 282 150 Q300 168 296 220 Q292 270 280 290 Q268 290 262 268z" fill="#e7e7e5" stroke="#8d979e" stroke-width="1.4"/>
+<text x="276" y="312" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#3f4c56" text-anchor="middle">Taiwan</text>
+<path d="M168 130 C168 158, 184 176, 204 192 C220 204, 230 212, 236 220" fill="none" stroke="url(#ccc)" stroke-width="18" stroke-dasharray="20 9" opacity=".85"/>
+<path d="M220 222 L252 236 L246 202z" fill="#5dbb8f"/>
+<text x="60" y="240" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle">China Coastal</text>
+<text x="60" y="261" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle">Current</text>
+<path d="M196 252 c8 -5 18 3 28 -2 c7 -3 11 2 15 -2" fill="none" stroke="#2f8f4e" stroke-width="5" stroke-linecap="round" transform="rotate(8 196 252)"/>
+<path d="M196 252 c8 -5 18 3 28 -2 c7 -3 11 2 15 -2" fill="none" stroke="#a7dcb4" stroke-width="2" stroke-linecap="round" transform="rotate(8 196 252)"/>
+<path d="M206 272 c8 -5 18 3 28 -2 c7 -3 11 2 15 -2" fill="none" stroke="#2f8f4e" stroke-width="5" stroke-linecap="round" transform="rotate(-6 206 272)"/>
+<path d="M206 272 c8 -5 18 3 28 -2 c7 -3 11 2 15 -2" fill="none" stroke="#a7dcb4" stroke-width="2" stroke-linecap="round" transform="rotate(-6 206 272)"/>
+<path d="M226 290 c8 -5 18 3 28 -2 c7 -3 11 2 15 -2" fill="none" stroke="#2f8f4e" stroke-width="5" stroke-linecap="round" transform="rotate(12 226 290)"/>
+<path d="M226 290 c8 -5 18 3 28 -2 c7 -3 11 2 15 -2" fill="none" stroke="#a7dcb4" stroke-width="2" stroke-linecap="round" transform="rotate(12 226 290)"/>
+<rect x="14" y="74" width="220" height="50" rx="25" fill="#c6e3f4" stroke="#fff" stroke-width="2"/>
+<text x="124" y="94" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="middle">Likely source</text>
+<text x="124" y="114" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="middle">northern China (haplotypes)</text>
+<circle cx="268" cy="172" r="7.5" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<polygon points="258.0,208.5 260.9,216.0 268.9,216.4 262.8,221.5 264.8,229.3 258.0,225.0 251.2,229.3 253.2,221.5 247.1,216.4 255.1,216.0" fill="#E69F00" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="318" y="74" width="302" height="50" rx="25" fill="#c6e3f4" stroke="#fff" stroke-width="2"/>
+<circle cx="342" cy="99" r="8" fill="#56B4E9" stroke="#15232c" stroke-width="1.6"/>
+<text x="358" y="94" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">2018: first seen</text>
+<text x="358" y="114" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="start">at the Taoyuan Algal Reef</text>
+<rect x="318" y="134" width="302" height="76" rx="26" fill="#fbe1b6" stroke="#fff" stroke-width="2"/>
+<polygon points="342.0,160.5 344.9,168.0 352.9,168.4 346.8,173.5 348.8,181.3 342.0,177.0 335.2,181.3 337.2,173.5 331.1,168.4 339.1,168.0" fill="#E69F00" stroke="#15232c" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="358" y="158" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#15232c" text-anchor="start">June 2023: Changhua bloom</text>
+<text x="358" y="179" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="start">about 30 km of coast,</text>
+<text x="358" y="199" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#15232c" text-anchor="start">oyster yields down about 30%</text>
+<rect x="318" y="222" width="302" height="96" rx="20" fill="#fff" fill-opacity=".96" stroke="#15232c" stroke-width="1.6"/>
+<text x="469.0" y="246" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#15232c" text-anchor="middle">Grows fastest in</text>
+<text x="469" y="270" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">nutrient-rich, less salty,</text>
+<text x="469" y="292" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#15232c" text-anchor="middle">spring-like water</text>
 <text x="20" y="348" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" fill="#3f4c56" text-anchor="start"><tspan font-style="italic">Ulva meridionalis</tspan>. Botanica Marina 2025.</text>
 <rect x="560" y="330" width="62" height="24" rx="12" fill="#fff" stroke="#aebbc4" stroke-width="1.4"/>
 <text x="591" y="348" font-family="system-ui,-apple-system,'Noto Sans TC','PingFang TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#3f4c56" text-anchor="middle">示意</text>
