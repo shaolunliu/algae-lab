@@ -130,29 +130,32 @@ TEMPLATE = """<!DOCTYPE html>
 
 
 HOME_LATEST = 5  # how many papers the Home page shows under "Latest papers"
-HOME_ATTR = re.compile(r'\s+data-home(?:-[a-z]+)?="[^"]*"')
 
 
 def latest_papers() -> str:
-    """Home-page "Latest papers" list, taken from src/publications.html.
+    """Home-page "Latest papers" list, read from src/publications.html.
 
-    A paper appears on the Home page when its <li> carries data-home="Tag" (the tag shown
-    beside it). The first HOME_LATEST such papers, in the order of the publication list
-    (newest first), are shown. Optional data-home-title and data-home-journal give a
-    shorter title or journal name for the Home page (HTML-escaped, e.g. &lt;i&gt;).
+    src/home-latest.json says which papers to feature (by a piece of their title, in the
+    order shown), the tag beside each, and optional shorter title/journal for the Home page.
+    Title, link, journal and year come from the publication list, which is only read, never
+    changed. The first HOME_LATEST entries are shown; new ORCID papers are added on top.
     """
     pubs = (ROOT / "src" / "publications.html").read_text(encoding="utf-8")
-    journal_part = pubs.split('id="books"')[0].split("Books &amp; book chapters")[0]
+    journal_part = pubs.split("Books &amp; book chapters")[0]
+    picks = json.loads((ROOT / "src" / "home-latest.json").read_text(encoding="utf-8"))["papers"]
+    items = re.findall(r"<li>(.*?)</li>", journal_part, flags=re.S)
     rows = []
-    for m in re.finditer(r"<li((?:\s+data-home[a-z-]*=\"[^\"]*\")+)>(.*?)</li>", journal_part, flags=re.S):
-        attrs = dict(re.findall(r'(data-home[a-z-]*)="([^"]*)"', m.group(1)))
-        item = m.group(2)
-        tag = html.unescape(attrs["data-home"])
-        jm = re.search(r"<i>(.*?)</i>", item)
-        journal = html.unescape(attrs["data-home-journal"]) if "data-home-journal" in attrs else (jm.group(1) if jm else "")
+    for pick in picks:
+        item = next((i for i in items if pick["match"] in re.sub(r"<[^>]+>", "", i)), None)
+        if item is None:
+            print(f"warning: home-latest.json: no paper matches {pick['match']!r}")
+            continue
         link = re.search(r'<a href="([^"]+)">(.*?)</a>', item, flags=re.S)
-        if "data-home-title" in attrs:
-            title = html.unescape(attrs["data-home-title"])
+        # The journal is the first italic text after the title (titles can hold italic names).
+        jm = re.compile(r"<i>(.*?)</i>").search(item, link.end() if link else 0)
+        journal = pick.get("journal") or (jm.group(1) if jm else "")
+        if pick.get("title"):
+            title = pick["title"]
         elif link:
             title = link.group(2)
         else:  # no link: the text between "YEAR. " and the journal
@@ -166,16 +169,13 @@ def latest_papers() -> str:
         else:
             ym = re.search(r"\b((?:19|20)\d\d)[a-z]?\.", item)
             when = f" {ym.group(1)}" if ym else ""
-        rows.append(f'    <li><p class="latest-meta"><span class="tag">{html.escape(tag)}</span> <i>{journal}</i>{when}</p>'
+        rows.append(f'    <li><p class="latest-meta"><span class="tag">{html.escape(pick["tag"])}</span> <i>{journal}</i>{when}</p>'
                     f'<p class="latest-title">{title}</p></li>')
         if len(rows) == HOME_LATEST:
             break
     return "\n".join(rows)
 
-
 def enhance_publications(body: str) -> str:
-    # The data-home markers only feed the Home page; keep them out of the published page.
-    body = HOME_ATTR.sub("", body)
     # Bold the PI's name in author lists so it stands out when scanning.
     body = re.sub(r"(?<![A-Za-z])Liu SL(\*?)", r"<strong>Liu SL\1</strong>", body)
     body = body.replace("劉少倫", "<strong>劉少倫</strong>")

@@ -55,14 +55,18 @@ and `sitemap.xml`. Change `BASE_URL` there if the site moves to another address.
   ("自動建置網頁"), and pushes `main` to `gh-pages`. So after editing `src/` you only need to
   push `main`; running the build locally first is still fine and keeps diffs readable.
   Pull from `main` before working, because the bot may have added a commit.
-- **Home "Latest papers"** comes from `src/publications.html`: the first 5 `<li>` that carry
-  `data-home="Tag"`, in list order. Optional `data-home-title` / `data-home-journal` give a
-  shorter title or journal name (HTML-escaped). The markers are stripped from the
-  published Publications page. Do not hand-edit the list in `src/index.html` (`<!--LATEST-->`).
+- **Allen's rule (2026-12-13): automation must not change his publication list.** Every
+  existing entry in `src/publications.html` stays exactly as he wrote it (text, order, italics).
+  Scripts only read it; the ORCID check may only add new `<li>` lines, through a PR he approves.
+- **Home "Latest papers"** is read from `src/publications.html`. `src/home-latest.json` lists which
+  papers to show (a piece of the title as `match`), in display order, the tag beside each and
+  optional shorter `title` / `journal` for the Home page. The first 5 are shown. Do not hand-edit
+  the list in `src/index.html` (`<!--LATEST-->`).
 - **Weekly ORCID check** (`.github/workflows/orcid-papers.yml`, Mondays 09:00 Taiwan):
   `tools/orcid_check.py` compares Allen's public ORCID record (0000-0002-4936-0459) with the
-  publication list, drafts missing papers from Crossref (tag `data-home="New paper"`), fills
-  in volume/pages for "(In Press)" entries once published, and opens a pull request from
+  publication list, drafts missing papers from Crossref (added at the top of their year, and at the
+  top of `src/home-latest.json` with tag "New paper"), never touches existing entries (an
+  "(In Press)" entry stays as Allen wrote it), and opens a pull request from
   `auto/orcid-new-papers`. Allen must merge it; nothing is published automatically. A PR he
   closes without merging marks those DOIs as turned down (read from the PR body), and
   `tools/orcid-ignore.txt` can list more DOIs or titles to skip. The draft has no `*` for the
@@ -79,7 +83,7 @@ and `sitemap.xml`. Change `BASE_URL` there if the site moves to another address.
 
 - **Add a paper:** usually the weekly ORCID pull request does this. By hand: in
   `src/publications.html`, add an `<li>` at the top of the right year's `<ul class="pubs">`
-  (add `data-home="Tag"` to show it on the Home page) (add a new `<h2 class="year">` block for a new year, above the older years).
+  (add it to `src/home-latest.json` to show it on the Home page) (add a new `<h2 class="year">` block for a new year, above the older years).
   Follow the existing format: authors (corresponding author with `*`), year, linked title,
   journal volume: pages. Mark popular-science pieces with (科普文章) as the old site did.
 - **Lab members:** `src/about.html`, list `Current Lab Members`.

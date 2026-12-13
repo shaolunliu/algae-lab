@@ -2,11 +2,12 @@
 """Look for papers on Allen's public ORCID record that the website does not list yet.
 
 Run weekly by .github/workflows/orcid-papers.yml. It reads the public ORCID record,
-compares it with src/publications.html (by DOI, then by title), and for each paper that
-is missing it writes a draft entry into src/publications.html, using Crossref for the
-author list, journal, volume and pages. A paper listed on the site as "(In Press)" whose
-published version now has a DOI is updated in place. Nothing is published by this
-script: the workflow puts the changes on a branch and opens a pull request for Allen.
+compares it with src/publications.html (by DOI, then by title, year, first author and
+pages), and for each paper that is missing it adds a draft entry to src/publications.html,
+using Crossref for the author list, journal, volume and pages, and features it on the Home
+page through src/home-latest.json. Allen's existing entries are never changed, reordered or
+removed: only new <li> lines are added. Nothing is published by this script: the workflow
+puts the changes on a branch and opens a pull request for Allen to approve.
 
     python3 tools/orcid_check.py --summary summary.md [--ignore ignore.txt]
 
@@ -187,6 +188,10 @@ def listed_already(cr, title, entries):
     return False
 
 
+def cr_title(cr, w):
+    return keep_italics((cr.get("title") or [w["title"]])[0]) if cr else w["title"]
+
+
 def insert_entry(text, li, year):
     head = f'<h2 class="year">{year}</h2>\n<ul class="pubs">\n'
     if head in text:
@@ -222,7 +227,7 @@ def main():
     text = PUBS.read_text(encoding="utf-8")
     entries = site_entries(text)
     site_dois = set().union(*(e["dois"] for e in entries))
-    added, updated, skipped = [], [], []
+    added, skipped, home_add = [], [], []
 
     for w in orcid_works():
         if w["type"] not in ("journal-article", "review"):
@@ -232,33 +237,21 @@ def main():
             continue
         if w["doi"] and w["doi"] in site_dois:
             continue
-        match = next((e for e in entries if similar(t, e["title"])), None)
-        if match:
-            if match["in_press"] and w["doi"] and not match["dois"]:
-                cr = crossref(w["doi"])
-                li, year, notes = format_entry(w, cr)
-                if "(In Press)" in li:
-                    continue  # still no volume/pages: leave the site entry as it is
-                # Keep the site's own author list (with its * marks) and Home-page markers.
-                old = match["html"]
-                attrs = re.match(r"<li([^>]*)>", old).group(1)
-                authors = re.match(r"<li[^>]*>(.*?\.\s*(?:19|20)\d\d[a-z]?\.)", old, flags=re.S)
-                new_body = re.sub(r"^<li[^>]*>.*?\.\s*(?:19|20)\d\d[a-z]?\.", "", li, flags=re.S)
-                new = f"<li{attrs}>" + (authors.group(1) if authors else "") + new_body
-                text = text.replace(old, new, 1)
-                updated.append((w, notes))
-            continue
+        if any(similar(t, e["title"]) for e in entries):
+            continue  # already listed (an "In Press" entry is left exactly as Allen wrote it)
         if not w["doi"]:
             continue  # no DOI: usually a meeting abstract or unpublished work
         cr = crossref(w["doi"])
         if cr and listed_already(cr, t, entries):
             continue
         li, year, notes = format_entry(w, cr)
+        li = li.replace('<li data-home="New paper">', "<li>")
         if not re.match(r"\d{4}$", str(year)):
             skipped.append(w)
             continue
         text = insert_entry(text, li, year)
         added.append((w, year, notes))
+        home_add.append({"match": re.sub(r"<[^>]+>", "", cr_title(cr, w))[:60], "tag": "New paper"})
 
     lines = []
     if added:
@@ -266,28 +259,33 @@ def main():
         for w, year, notes in added:
             lines.append(f"- **{year}** {w['title']}  \n  {w['journal']}" + (f" · https://doi.org/{w['doi']}" if w['doi'] else ""))
             lines.append("  - 待確認：" + "；".join(notes))
-        lines.append("\n加入的論文也會出現在首頁「最新論文」，標籤先寫 New paper；想換成主題標籤或不放首頁，跟 Claude 說一聲即可。\n")
-    if updated:
-        lines.append("## 已出版、補上卷期頁碼（原本標 In Press）\n")
-        for w, notes in updated:
-            lines.append(f"- {w['title']} · https://doi.org/{w['doi']}")
+        lines.append("\n你原本的著作條目一筆都沒有更動，只在對應年份的最上方加入新的一行。加入的論文也會出現在首頁「最新論文」，標籤先寫 New paper；想換成主題標籤或不放首頁，跟 Claude 說一聲即可。\n")
     if skipped:
         lines.append("\n## 沒有年份、沒有自動加入\n")
         for w in skipped:
             lines.append(f"- {w['title']}")
-    dois = [w["doi"] for w, *_ in added + [(u[0],) for u in updated] if w["doi"]]
+    dois = [w["doi"] for w, *_ in added if w["doi"]]
     lines.append(f"\n<!-- orcid-dois: {' '.join(dois)} -->")
     titles = [norm_title(w["title"]) for w, *_ in added if not w["doi"]]
     for t in titles:
         lines.append(f"<!-- orcid-title: {t} -->")
     Path(args.summary).write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    changed = bool(added or updated)
+    changed = bool(added)
     if changed:
+        before = PUBS.read_text(encoding="utf-8")
+        # Safety: every line Allen wrote must still be there, unchanged and in order.
+        old_lines = [l for l in before.splitlines()]
+        new_lines = iter(text.splitlines())
+        assert all(any(l == n for n in new_lines) for l in old_lines), "existing entries changed"
         PUBS.write_text(text, encoding="utf-8")
+        home = ROOT / "src" / "home-latest.json"
+        data = json.loads(home.read_text(encoding="utf-8"))
+        data["papers"] = home_add + data["papers"]
+        home.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     flag = "changes=" + ("yes" if changed else "no")
     print(flag)
-    print(f"added {len(added)}, updated {len(updated)}, skipped {len(skipped)}")
+    print(f"added {len(added)}, skipped {len(skipped)}")
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
             f.write(flag + "\n")

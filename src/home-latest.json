@@ -1,0 +1,28 @@
+{
+  "_about": "Which papers from src/publications.html appear under 'Latest papers' on the Home page. The page shows the first 5 papers listed here, in this order; the weekly ORCID check adds new papers at the top. 'match' is a piece of the paper's title as written in the publication list; 'tag' is the label shown beside it; 'title' and 'journal' are optional shorter versions for the Home page only. This file never changes the publication list.",
+  "papers": [
+    {
+      "match": "Sedimentation-driven environmental filtering",
+      "tag": "Algal reef"
+    },
+    {
+      "match": "A multilocus Nanopore eDNA workflow",
+      "tag": "eDNA"
+    },
+    {
+      "match": "Fascinating single-cell red algae",
+      "tag": "Cyanidiales"
+    },
+    {
+      "match": "Visia morganiae (Batrachospermales",
+      "tag": "New species",
+      "title": "<i>Visia morganiae</i>, a new pseudocryptic freshwater red alga from Taiwan"
+    },
+    {
+      "match": "Hidden reef builders",
+      "tag": "Algal reef",
+      "journal": "Aquatic Conservation",
+      "title": "Hidden reef builders: sediment masks crustose coralline algae in the Taoyuan Algal Reef"
+    }
+  ]
+}

@@ -82,14 +82,22 @@ def doi_exists(url):
     if not m:
         return None
     doi = m.group(0).rstrip(".,;)")
-    api = "https://doi.org/api/handles/" + urllib.parse.quote(doi, safe="/")
-    try:
-        with urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=30) as r:
-            return json.load(r).get("responseCode") == 1
-    except urllib.error.HTTPError as e:
-        return False if e.code == 404 else None
-    except Exception:
-        return None
+    # A publisher address may carry extra path parts after the DOI (".../ycae151/7915400"),
+    # so also try the DOI with trailing parts removed.
+    parts = doi.split("/")
+    answers = []
+    for n in range(len(parts), 1, -1):
+        api = "https://doi.org/api/handles/" + urllib.parse.quote("/".join(parts[:n]), safe="/")
+        try:
+            with urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=30) as r:
+                if json.load(r).get("responseCode") == 1:
+                    return True
+                answers.append(False)
+        except urllib.error.HTTPError as e:
+            answers.append(False if e.code == 404 else None)
+        except Exception:
+            answers.append(None)
+    return False if answers and all(a is False for a in answers) else None
 
 
 def check(url):
