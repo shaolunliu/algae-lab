@@ -183,6 +183,8 @@ a.card .pair img { aspect-ratio: 2 / 3 !important; }
 
 .members { list-style: none; padding: 0; }
 .members li { padding: .5rem 0; border-bottom: 1px solid var(--line); }
+.members li.has-photo { display: flex; align-items: center; gap: 1rem; }
+.member-photo { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: var(--shadow); }
 
 /* publications */
 .year { font-size: 1.4rem; margin-top: 2.5rem; padding-bottom: .3rem; border-bottom: 3px solid var(--accent); scroll-margin-top: 6rem; }
