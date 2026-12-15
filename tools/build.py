@@ -46,7 +46,7 @@ BANDS = {
     "research": ("images/old-site/home/home-06-algal-reef.jpg", "From acidic hot springs to coral reefs"),
     "publications": ("images/old-site/publications/pub-field-02-algal-reef-quadrat.jpg", "Journal papers, books and book chapters, 2004 to now"),
     "outreach": ("images/old-site/publications/pub-field-03-intertidal-ulva-flat.jpg", "科普文章、專家意見與媒體受訪"),
-    "culture-collection": ("images/old-site/culture-collection/culture-01-cyanidiales-habitats-a-g.jpg", "Tung-Hai Algal Lab strains from geothermal areas"),
+    "culture-collection": ("images/old-site/about/about-01-endolithic-cyanidiales.jpg", "Tung-Hai Algal Lab strains from geothermal areas"),
     "gallery": ("images/old-site/publications/pub-field-09-coral-with-algal-turf.jpg", "Algae we meet in the field and under the microscope"),
     "about": ("images/old-site/publications/pub-field-01-beach-team.jpg", "Who we are and the people in the lab"),
 }
