@@ -24,7 +24,7 @@ Pages: `index` (Home), `research` (five research themes + new taxa), `publicatio
 `tools/build.py` also: bolds "Liu SL"/劉少倫 in the publication list, adds a year ids and the
 "Jump to year" menu at the `<!--JUMP-->` placeholder in `src/publications.html`, writes canonical,
 Open Graph/Twitter sharing tags, a JSON-LD Person record on the Home page (ORCID + Google Scholar),
-and `sitemap.xml`. Change `BASE_URL` there if the site moves to another address.
+and `sitemap.xml` (each page keeps its old `lastmod` unless its generated HTML changed). Change `BASE_URL` there if the site moves to another address.
 
 ## Rules for content
 
@@ -133,3 +133,4 @@ longer needed. Live site: https://shaolunliu.github.io/algae-lab/
 - `googleff15640fe49af2b4.html` at the repo root verifies the site in Allen's Search Console (2026-12-13). Never delete or rename it. The sitemap to submit is `sitemap.xml`.
 
 - Scientific names in paper titles are italicized at build time (`GENERA` in `tools/build.py`). When a new paper names a genus not in that list, add it there.
+- No robots.txt here on purpose: on a project site Google only reads `https://shaolunliu.github.io/robots.txt` (the host root), so a `robots.txt` in this repo would be ignored. Submit the sitemap in Search Console instead.
