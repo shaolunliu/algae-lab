@@ -289,6 +289,15 @@ def site_stats() -> dict:
 def build():
     stats = site_stats()
     urls = []
+    # Keep each page's previous <lastmod> unless the page itself changed, so
+    # Google sees real change dates instead of every page "changed today".
+    today = date.today().isoformat()
+    old_lastmod = {}
+    sm_path = ROOT / "sitemap.xml"
+    if sm_path.exists():
+        for loc, mod in re.findall(r"<loc>(.*?)</loc><lastmod>(.*?)</lastmod>", sm_path.read_text(encoding="utf-8")):
+            old_lastmod[loc] = mod
+    lastmods = {}
     for name, label, band_title, desc, lang in PAGES:
         nav = "\n".join(
             f'        <li><a href="{n}.html"{" aria-current=\"page\"" if n == name else ""}>{html.escape(l)}</a></li>'
@@ -319,12 +328,14 @@ def build():
             lang=lang, title=html.escape(title), desc=html.escape(desc), url=url, site=html.escape(SITE_NAME),
             og_image=OG_IMAGE, jsonld=jsonld, nav=nav, band=band, body=body, css_v=css_v,
         )
-        (ROOT / f"{name}.html").write_text(out, encoding="utf-8")
+        page_path = ROOT / f"{name}.html"
+        unchanged = page_path.exists() and page_path.read_text(encoding="utf-8") == out
+        lastmods[url] = old_lastmod.get(url, today) if unchanged else today
+        page_path.write_text(out, encoding="utf-8")
         urls.append(url)
         print("wrote", f"{name}.html")
-    today = date.today().isoformat()
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    sm += [f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>" for u in urls]
+    sm += [f"  <url><loc>{u}</loc><lastmod>{lastmods[u]}</lastmod></url>" for u in urls]
     sm.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     print("wrote sitemap.xml")
