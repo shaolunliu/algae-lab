@@ -1,0 +1,18 @@
+# Dependabot checks once a week whether the GitHub Actions used by the workflows
+# (actions/checkout, actions/setup-python) have newer versions, and opens a pull
+# request for each one. Nothing changes until Allen (or Claude, on his word) merges it.
+# Dependabot reads this file from the default branch (still old-site-photos), so the
+# same file is kept on main and on old-site-photos. Both entries are needed because
+# the scheduled workflows also have copies on old-site-photos.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: main
+    schedule:
+      interval: weekly
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: old-site-photos
+    schedule:
+      interval: weekly

@@ -79,6 +79,15 @@ and `sitemap.xml` (each page keeps its old `lastmod` unless its generated HTML c
   copies of `orcid-papers.yml` and `check-links.yml` are also committed there. Keep both
   copies the same, or ask Allen to make `main` the default branch (Settings > General).
 
+## Security settings (checked 2026-12-19)
+
+- Secret scanning and push protection are on. `.github/dependabot.yml` (on `main` and on
+  `old-site-photos`) has Dependabot open weekly pull requests for newer GitHub Actions versions;
+  merge them only when Allen says so.
+- This session cannot change repository settings (branch protection, Dependabot alerts and
+  security updates, default branch): those are for Allen in GitHub Settings.
+- Workflows keep `permissions` to what each needs; the site loads no outside scripts, fonts or frames.
+
 ## Common edits
 
 - **Add a paper:** usually the weekly ORCID pull request does this. By hand: in
