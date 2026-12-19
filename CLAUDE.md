@@ -116,8 +116,8 @@ and `sitemap.xml` (each page keeps its old `lastmod` unless its generated HTML c
 - The Visia morganiae title was updated to "pseudocryptic" (accepted version) at Allen's request on 2026-12-12.
 - Older paper links used to point to PDFs on the old server (`algae.thu.edu.tw/lab/publications/`).
   On 2026-12-20 Allen asked to stop linking there: they now go to each paper's DOI or the journal's own
-  page (only the href changed). The two MiTalkzine pieces (2018) have no page that could be checked,
-  so their titles are now plain text.
+  page (only the href changed). The two MiTalkzine pieces (2018) have no outlet page, so at Allen's
+  request their PDFs (from his Google Drive) are in `papers/` and the titles link there.
 - No custom domain is set up.
 
 ## Publishing
