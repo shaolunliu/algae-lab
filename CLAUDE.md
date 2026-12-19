@@ -114,8 +114,10 @@ and `sitemap.xml` (each page keeps its old `lastmod` unless its generated HTML c
   rock wall, About/Gallery coral reef) were CSS backgrounds and were not saved; the new site uses a
   plain title band instead, and the Home hero uses `home-07-intertidal-survey-divers.jpg`.
 - The Visia morganiae title was updated to "pseudocryptic" (accepted version) at Allen's request on 2026-12-12.
-- Many older paper links point to PDFs on `algae.thu.edu.tw/lab/publications/`, copied as they were
-  on the old site. Check that they still open before relying on them.
+- Older paper links used to point to PDFs on the old server (`algae.thu.edu.tw/lab/publications/`).
+  On 2026-12-20 Allen asked to stop linking there: they now go to each paper's DOI or the journal's own
+  page (only the href changed). The two MiTalkzine pieces (2018) have no page that could be checked,
+  so their titles are now plain text.
 - No custom domain is set up.
 
 ## Publishing
