@@ -22,7 +22,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       TITLE: 網站有失效的連結
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
       - uses: actions/setup-python@v5

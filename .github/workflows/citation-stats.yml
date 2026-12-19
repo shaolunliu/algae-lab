@@ -28,7 +28,7 @@ jobs:
     env:
       BRANCH: ${{ inputs.branch || 'main' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ env.BRANCH }}
           fetch-depth: 0
