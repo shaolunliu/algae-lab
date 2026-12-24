@@ -317,7 +317,7 @@ def build():
             body = enhance_publications(body)
         if name == "index":
             body = body.replace("<!--LATEST-->", latest_papers())
-        if name in ("publications", "index", "research"):
+        if name in ("publications", "index", "research", "culture-collection"):
             body = italicize_taxa(body)
         url = BASE_URL if name == "index" else f"{BASE_URL}{name}.html"
         jsonld = ""
